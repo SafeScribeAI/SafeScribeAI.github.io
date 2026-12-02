@@ -24,6 +24,8 @@ We do not operate a server that receives your content. We do not collect analyti
 
 Recordings, transcripts and settings are stored on your device only, in the app's private storage. They are excluded from backups on both iOS and Android, so they do not travel off the device even in a backup. On iOS they also carry the operating system's own encryption (iOS Data Protection).
 
+The app keeps the audio you transcribe, so you can listen back while you read and transcribe again later. You can turn this off in **Settings → Keep audio**, and you can delete the audio of any transcript at any time; deleting a transcript deletes its audio too.
+
 Deleting the app removes them. You can also delete individual transcripts, or everything at once from **Settings → Delete All Data**. Because we never receive a copy, deletion on your device is final — there is nothing left for us to erase.
 
 ## When the app uses the internet
@@ -54,9 +56,9 @@ Because your audio and transcripts are processed only on your own device and are
 
 We hold no copy of your data, so there is nothing for us to hand over, correct or delete. In practice your rights are exercised on your own device:
 
-- **Access and portability:** **Settings → Export everything** writes your transcripts to a file you control.
+- **Access and portability:** **Settings → Export everything** writes your transcripts and kept audio to files you control.
 - **Erasure:** **Settings → Delete All Data** removes recordings, transcripts and queued jobs from the device. Deleting the app removes them as well.
-- **Rectification:** the app does not edit transcripts. An exported or copied transcript is yours to correct in any editor.
+- **Rectification:** open a transcript and choose **Correct text** to fix it in the app. An exported or copied transcript is also yours to correct in any editor.
 - **Objection and restriction:** there is no processing by us to object to or restrict.
 
 If you believe we nevertheless hold personal data about you, write to [safescribeai@gmail.com](mailto:safescribeai@gmail.com) and we will respond within one month. If you are in the EEA or the UK you may also lodge a complaint with your national supervisory authority (in the UK, the Information Commissioner's Office); in Türkiye, with the Personal Data Protection Authority (KVKK Kurumu).

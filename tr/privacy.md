@@ -24,6 +24,8 @@ Hiçbir şey.
 
 Kayıtlar, metinler ve ayarlar yalnızca cihazınızda, uygulamanın özel alanında saklanır. iOS'ta da Android'de de yedeklerin dışında tutulur; yani bir yedekle bile cihazdan çıkmazlar. iOS'ta ayrıca işletim sisteminin kendi şifrelemesiyle (iOS Data Protection) korunur.
 
+Uygulama, yazıya dönüştürdüğünüz sesi saklar; amaç, metni okurken dinleyebilmeniz ve sonra yeniden yazıya dönüştürebilmenizdir. **Ayarlar → Sesi sakla** ile kapatabilir, dilediğiniz metnin sesini dilediğiniz an silebilirsiniz; bir metni silmek sesini de siler.
+
 Uygulamayı silmek bunları da siler. Dilerseniz tek tek metinleri ya da **Ayarlar → Tüm Verileri Sil** ile hepsini birden silebilirsiniz. Bizde hiçbir kopyası olmadığı için cihazınızdaki silme işlemi nihaidir — bizim silecek bir şeyimiz kalmaz.
 
 ## Uygulama interneti ne zaman kullanır
@@ -54,9 +56,9 @@ Sesiniz ve metinleriniz yalnızca kendi cihazınızda işlendiği ve bize hiç i
 
 Verinizin bizde bir kopyası yok; dolayısıyla teslim edeceğimiz, düzelteceğimiz ya da sileceğimiz bir şey de yok. Haklarınız uygulamada, kendi cihazınızda kullanılır:
 
-- **Erişim ve taşınabilirlik:** **Ayarlar → Tümünü dışa aktar**, metinlerinizi sizin kontrolünüzdeki bir dosyaya yazar.
+- **Erişim ve taşınabilirlik:** **Ayarlar → Tümünü dışa aktar**, metinlerinizi ve saklanan sesleri sizin kontrolünüzdeki dosyalara yazar.
 - **Silme:** **Ayarlar → Tüm Verileri Sil**, kayıtları, metinleri ve kuyruktaki işleri cihazdan kaldırır. Uygulamayı silmek de aynı sonucu verir.
-- **Düzeltme:** uygulama metinleri düzenlemez. Dışa aktardığınız ya da kopyaladığınız metni dilediğiniz düzenleyicide düzeltebilirsiniz.
+- **Düzeltme:** bir metni açıp **Metni düzelt** ile uygulamada düzeltebilirsiniz. Dışa aktardığınız ya da kopyaladığınız metni de dilediğiniz düzenleyicide düzeltebilirsiniz.
 - **İtiraz ve sınırlama:** bizim yürüttüğümüz bir işleme olmadığı için itiraz edilecek ya da sınırlanacak bir işleme yoktur.
 
 Buna rağmen hakkınızda kişisel veri tuttuğumuzu düşünüyorsanız [safescribeai@gmail.com](mailto:safescribeai@gmail.com) adresine yazın; bir ay içinde yanıt veririz. AEA ya da Birleşik Krallık'taysanız ulusal denetim otoritenize (Birleşik Krallık'ta Information Commissioner's Office), Türkiye'deyseniz Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız da vardır.

@@ -28,7 +28,7 @@ SafeScribe is free. Every feature, including speaker separation, is available to
 
 ## The model download
 
-SafeScribe needs a one-time download of its speech recognition model (about 874 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan.
+SafeScribe needs a one-time download of its speech recognition model (about 866 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan.
 
 ## Your content
 

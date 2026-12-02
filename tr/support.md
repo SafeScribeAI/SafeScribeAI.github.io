@@ -21,7 +21,7 @@ Hayır. Yazıya dönüştürme tamamen cihazınızda çalışır. Uçak modunu a
 
 ### İlk açılışta neden büyük bir indirme var?
 
-Konuşma tanıma için bir model dosyası gerekiyor (yaklaşık 874 MB). Bir kez iner ve cihazınızda kalır. Mümkünse Wi‑Fi kullanın — uygulama mobil veriyle indirmeden önce sizi uyarır.
+Konuşma tanıma için bir model dosyası gerekiyor (yaklaşık 866 MB). Bir kez iner ve cihazınızda kalır. Mümkünse Wi‑Fi kullanın — uygulama mobil veriyle indirmeden önce sizi uyarır.
 
 ### İndirme başarısız oldu veya yarıda kaldı.
 

@@ -21,7 +21,7 @@ No. Transcription runs entirely on your device. You can turn on airplane mode an
 
 ### Why is there a large download the first time?
 
-Speech recognition needs a model file (about 874 MB). It downloads once and stays on your device. Use Wi‑Fi if you can — the app warns you before downloading over mobile data.
+Speech recognition needs a model file (about 866 MB). It downloads once and stays on your device. Use Wi‑Fi if you can — the app warns you before downloading over mobile data.
 
 ### The download failed or stopped partway.
 

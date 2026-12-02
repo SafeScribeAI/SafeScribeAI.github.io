@@ -1,9 +1,10 @@
 SafeScribe AI — Proprietary License
 
-Copyright (c) 2026 Sungur Zahid Erdim. All rights reserved.
+Copyright (c) 2026 SafeScribe. All rights reserved.
 
 This software and associated documentation files (the "Software") are the
-proprietary and confidential property of Sungur Zahid Erdim (the "Licensor").
+proprietary and confidential property of the developer of SafeScribe (the
+"Licensor").
 Unauthorized use, reproduction, distribution, modification, sublicensing, or
 disclosure of the Software, in whole or in part, is strictly prohibited.
 
@@ -14,7 +15,7 @@ confer any right to use, copy, distribute, run in production, or create
 derivative works.
 
 Any use of the Software requires a separate written agreement signed by
-the Licensor. For licensing inquiries, contact via GitHub: @sungurerdim.
+the Licensor. For licensing inquiries, write to safescribeai@gmail.com.
 
 Third-party components included in this repository are licensed under their
 own terms. Their licenses govern only those components; the rest of the

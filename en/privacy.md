@@ -42,7 +42,7 @@ There is no automatic crash reporting. If something goes wrong, you can open **S
 
 ## Support correspondence
 
-If you email us for support, we receive whatever you write, in an ordinary email inbox. We keep it only as long as needed to answer you, and we delete it on request. This is the only situation in which we hold anything about you at all.
+If you email us for support, we receive whatever you write, in an ordinary email inbox. We use it only to answer the request you sent us, which is also the legal ground for handling it. We keep it only as long as that takes, and we delete it on request. The inbox is provided by Google (Gmail), so your message is stored on that provider's servers, which may be outside your country. This is the only situation in which we hold anything about you at all.
 
 ## What this means
 

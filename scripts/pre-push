@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pre-push gate — Jekyll build sanity + cross-repo fact-drift guard.
+# Pre-push gate — Jekyll build sanity.
 # The local stand-in for CI (this repo has none). Bypass (use sparingly): git push --no-verify
 set -uo pipefail
 

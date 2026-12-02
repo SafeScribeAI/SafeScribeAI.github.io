@@ -10,7 +10,7 @@ page_key: support
 
 <div class="callout">
   <p><strong>Bize yazın:</strong> <a href="mailto:safescribeai@gmail.com">safescribeai@gmail.com</a></p>
-  <p>Türkçe veya İngilizce yazabilirsiniz. Genellikle birkaç iş günü içinde yanıtlıyoruz. Lütfen uygulama ve iOS sürümünüzü ekleyin — <strong>Ayarlar → Hata günlüğünü paylaş</strong> bunları sizin için bir rapora koyar; rapor ses ve transkript metni içermez.</p>
+  <p>Türkçe veya İngilizce yazabilirsiniz. Genellikle birkaç iş günü içinde yanıtlıyoruz. Lütfen uygulama ve işletim sistemi sürümünüzü ekleyin — <strong>Ayarlar → Hata günlüğünü paylaş</strong> bunları sizin için bir rapora koyar; rapor ses ve transkript metni içermez.</p>
 </div>
 
 ## Sık sorulan sorular
@@ -31,17 +31,9 @@ Konuşma tanıma için bir model dosyası gerekiyor (yaklaşık 874 MB). Bir kez
 
 Hayır. SafeScribe'da hesap, giriş ve kaybedilecek parola yoktur.
 
-### Bir kayıt en fazla ne kadar olabilir?
+### SafeScribe ücretsiz mi?
 
-Ücretsiz sürüm dosya başına en fazla 10 dakikayı yazıya dönüştürür. SafeScribe Pro bu sınırı kaldırır. Diğer tüm özellikler ücretsiz sürümde de açıktır.
-
-### Pro'yu satın aldım ama açılmadı.
-
-**Ayarlar → SafeScribe Pro**'yu açıp **Satın alımları geri yükle**'ye dokunun. App Store'da, satın alırken kullandığınız Apple Hesabı ile oturum açtığınızdan emin olun. Satın almanın mağaza hesabınıza bağlı olduğunu ve App Store ile Google Play arasında taşınmadığını unutmayın.
-
-### Nasıl iade alırım?
-
-İade işlemleri Apple tarafından, Apple'ın politikasına göre yürütülür — App Store satın alma geçmişinizden talep edebilirsiniz. Apple adına iade yapamayız.
+Evet. Her özellik herkese açıktır. Satın alınacak bir şey ve abonelik yoktur.
 
 ### Metinde hatalar var.
 

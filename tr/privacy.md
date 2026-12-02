@@ -42,7 +42,7 @@ Otomatik çökme raporlaması yoktur. Bir sorun yaşarsanız **Ayarlar → Hata 
 
 ## Destek yazışmaları
 
-Destek için bize e-posta yazarsanız, yazdıklarınız sıradan bir e-posta kutusuna ulaşır. Yalnızca size yanıt verebilmek için gereken süre boyunca saklarız ve talebiniz üzerine sileriz. Hakkınızda herhangi bir şey elimizde bulunduran tek durum budur.
+Destek için bize e-posta yazarsanız, yazdıklarınız sıradan bir e-posta kutusuna ulaşır. Bunu yalnızca bize ilettiğiniz talebi yanıtlamak için kullanırız; işlemenin hukuki sebebi de budur. Yanıt için gereken süre boyunca saklar, talebiniz üzerine sileriz. Posta kutusunu Google (Gmail) sağlar; iletiniz bu sağlayıcının, bulunduğunuz ülkenin dışında olabilen sunucularında saklanır. Hakkınızda herhangi bir şey elimizde bulunduran tek durum budur.
 
 ## Bunun anlamı
 

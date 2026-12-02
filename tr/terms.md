@@ -28,7 +28,7 @@ SafeScribe ücretsizdir. Konuşmacı ayrımı dâhil her özellik herkese açık
 
 ## Model indirmesi
 
-SafeScribe'ın yazıya dönüştürme yapabilmesi için konuşma tanıma modelini bir kez indirmesi gerekir (yaklaşık 866 MB). Bu indirme internet bağlantısı ister ve mobil veri planınızda ücrete yol açabilir.
+SafeScribe'ın yazıya dönüştürme yapabilmesi için konuşma tanıma modelini bir kez indirmesi gerekir (yaklaşık 866 MB). Bu indirme internet bağlantısı ister ve mobil veri planınızda ücrete yol açabilir. Çeviri isteğe bağlıdır ve bir indirme daha ister (yaklaşık 1,3 GB); sonrasında o da bağlantı istemez. Çeviriyi makine üretir, hata içerebilir.
 
 ## İçeriğiniz
 

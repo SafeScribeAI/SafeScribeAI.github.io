@@ -4,7 +4,7 @@ Served via GitHub Pages at `https://safescribeai.github.io/`. No custom domain.
 
 ## What this repo is
 
-The minimum public web surface a paid iOS app must have: Apple requires a
+The minimum public web surface a store-listed app must have: Apple requires a
 reachable Support URL and a Privacy Policy URL, and a reviewer actually opens
 them. Nothing else belongs here.
 
@@ -33,12 +33,12 @@ Front matter needs `lang` (`en`/`tr`) and `page_key` (`privacy`/`terms`/
 - **Never reintroduce server, account, balance, or data-controller language.**
   The app declares "Data Not Collected" to Apple; a page that contradicts that
   declaration is an app-removal risk, not a copy error.
-- **EEA/UK are out of scope** in v1 — no GDPR representative, no DSA trader
-  disclosure. Do not add GDPR framing back.
-- **Purchase disclosure is verbatim-locked** across three places: the app's
-  `pro_storeAccountNotice` l10n string, `terms.md`, and the store listing.
-  These exist because a disclaimer clause does not protect under Turkish Code
-  of Obligations art. 115 — actual disclosure does. Edit all three together.
+- **Scope is worldwide, EEA/UK included** (owner decision 2026-08-14). The
+  canon text lives in the app repo, `docs/HUKUK-METINLERI.md`; these pages
+  follow it. No GDPR Art. 27 representative is appointed (accepted risk,
+  app repo `docs/BOLGE-KAPSAMI.md`).
+- **The app is free** (owner decision 2026-12-02). Never reintroduce Pro,
+  purchase, restore, refund or per-file limit language.
 - **i18n is hand-written**, EN + TR only. No machine translation of legal text.
 
 ## Tracking

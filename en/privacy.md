@@ -8,7 +8,7 @@ page_key: privacy
 
 # Privacy Policy
 
-<p class="page-meta">Last updated: 1 August 2026</p>
+<p class="page-meta">Last updated: 2 December 2026</p>
 
 <div class="callout">
   <p><strong>In plain language:</strong> SafeScribe runs entirely on your device. Your recordings and transcripts are created, stored and deleted on your phone. They are never uploaded anywhere, because there is no SafeScribe server to upload them to. There is no account, no sign-in and no analytics.</p>
@@ -22,20 +22,19 @@ We do not operate a server that receives your content. We do not collect analyti
 
 ## Where your data lives
 
-Recordings, transcripts and settings are stored on your device only, in the app's private storage. They are protected by the operating system's own encryption (iOS Data Protection) and are excluded from iTunes, Finder and iCloud backups — so they do not travel off the device even in a backup.
+Recordings, transcripts and settings are stored on your device only, in the app's private storage. They are excluded from backups on both iOS and Android, so they do not travel off the device even in a backup. On iOS they also carry the operating system's own encryption (iOS Data Protection).
 
 Deleting the app removes them. You can also delete individual transcripts, or everything at once from **Settings → Delete All Data**. Because we never receive a copy, deletion on your device is final — there is nothing left for us to erase.
 
 ## When the app uses the internet
 
-Transcription itself never uses the internet. You can put the phone in airplane mode and it still works. There are exactly two exceptions, and neither involves your audio:
+Transcription itself never uses the internet. You can put the phone in airplane mode and it still works. There is exactly one exception, and it does not involve your audio:
 
 | Purpose | What happens |
 | --- | --- |
-| Downloading the speech model | The first time you use the app, it downloads the speech recognition model (about 874 MB) from Hugging Face. Like any download, the host can see your IP address. No information about you or your recordings is sent. |
-| Purchasing SafeScribe Pro | Handled entirely by Apple. We never see your payment details. Apple's privacy policy governs that transaction. |
+| Downloading the speech model | The first time you use the app, it downloads the speech recognition model (about 874 MB) from Hugging Face. Like any download, the host can see your IP address; Hugging Face's privacy policy applies to that connection. No information about you or your recordings is sent. |
 
-Every build of the app is checked by an automated gate that fails if network code appears anywhere outside these two paths. The claim above is enforced mechanically, not just promised.
+Every build of the app is checked by an automated gate that fails if network code appears anywhere outside this one path. The claim above is enforced mechanically, not just promised.
 
 ## The error report you can choose to send
 
@@ -45,11 +44,22 @@ There is no automatic crash reporting. If something goes wrong, you can open **S
 
 If you email us for support, we receive whatever you write, in an ordinary email inbox. We keep it only as long as needed to answer you, and we delete it on request. This is the only situation in which we hold anything about you at all.
 
-## Turkish data protection law (KVKK)
+## What this means
 
-SafeScribe is developed by an independent developer based in Türkiye.
+SafeScribe is developed by an independent developer based in Türkiye. The app is free; nothing is sold in it, so no payment or purchase data exists.
 
-Because your audio and transcripts are processed only on your own device and are never transmitted to us, no processing of your personal data by us takes place, and we do not act as a data controller (*veri sorumlusu*) for that content. The single exception is support correspondence described above, which you initiate and which we delete on request.
+Because your audio and transcripts are processed only on your own device and are never transmitted to us, we do not receive, store or otherwise process your personal data through the app. Our assessment is therefore that we do not act as a data controller (*veri sorumlusu*) for that content. This is our assessment of a fully on-device design; it is not legal advice, and it does not limit any right you have under applicable law. The single exception is the support correspondence described above, which you initiate and which we delete on request.
+
+## Your rights, on a device we cannot reach
+
+We hold no copy of your data, so there is nothing for us to hand over, correct or delete. In practice your rights are exercised on your own device:
+
+- **Access and portability:** **Settings → Export everything** writes your transcripts to a file you control.
+- **Erasure:** **Settings → Delete All Data** removes recordings, transcripts and queued jobs from the device. Deleting the app removes them as well.
+- **Rectification:** the app does not edit transcripts. An exported or copied transcript is yours to correct in any editor.
+- **Objection and restriction:** there is no processing by us to object to or restrict.
+
+If you believe we nevertheless hold personal data about you, write to [safescribeai@gmail.com](mailto:safescribeai@gmail.com) and we will respond within one month. If you are in the EEA or the UK you may also lodge a complaint with your national supervisory authority (in the UK, the Information Commissioner's Office); in Türkiye, with the Personal Data Protection Authority (KVKK Kurumu).
 
 ## Children
 
@@ -57,7 +67,7 @@ SafeScribe is intended for adults (18+). We do not knowingly direct the app at c
 
 ## Where SafeScribe is offered
 
-SafeScribe is not offered in the European Economic Area or the United Kingdom.
+SafeScribe is offered worldwide, including the European Economic Area (EEA) and the United Kingdom. Where the GDPR, the UK GDPR or the Turkish data protection law (KVKK) applies to you, the rights section above explains how they work for an app of this kind.
 
 ## Changes
 

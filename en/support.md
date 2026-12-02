@@ -10,7 +10,7 @@ page_key: support
 
 <div class="callout">
   <p><strong>Email us:</strong> <a href="mailto:safescribeai@gmail.com">safescribeai@gmail.com</a></p>
-  <p>Write in English or Turkish. We usually reply within a few business days. Please include your app version and iOS version — <strong>Settings → Share error log</strong> puts them in a report for you, and it contains no audio and no transcript text.</p>
+  <p>Write in English or Turkish. We usually reply within a few business days. Please include your app version and operating system version — <strong>Settings → Share error log</strong> puts them in a report for you, and it contains no audio and no transcript text.</p>
 </div>
 
 ## Common questions
@@ -31,17 +31,9 @@ Reopen **Settings → Transcription model** and start it again. Downloads resume
 
 No. SafeScribe has no accounts, no sign-in and no password to lose.
 
-### How long can a recording be?
+### Is SafeScribe free?
 
-The free version transcribes up to 10 minutes per file. SafeScribe Pro removes that limit. Every other feature is available in the free version.
-
-### I bought Pro but it is not unlocked.
-
-Open **Settings → SafeScribe Pro** and tap **Restore purchases**. Make sure you are signed in to the App Store with the same Apple Account you used to buy. Note that a purchase is tied to your store account and does not transfer between the App Store and Google Play.
-
-### How do I get a refund?
-
-Refunds are handled by Apple, under Apple's policy — request one through your App Store purchase history. We cannot issue refunds on Apple's behalf.
+Yes. Every feature is available to everyone. There is nothing to buy and no subscription.
 
 ### The transcript has mistakes.
 

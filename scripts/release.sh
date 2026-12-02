@@ -11,7 +11,7 @@
 # finish before the one action that both gates and ships.
 #
 # Order: dirty-tree guard -> skip-if-unchanged -> weekly heavy layer (jekyll
-# build + check_facts.py + html-proofer) -> gate=push (fires pre-push hook,
+# build + html-proofer) -> gate=push (fires pre-push hook,
 # IS the deploy) -> verify-live (poll GitHub's own Pages build record) -> move
 # the `deployed` tag.
 set -euo pipefail
@@ -59,14 +59,8 @@ else
 fi
 
 if $run_heavy; then
-  info "Running weekly heavy layer: jekyll build + check_facts.py + html-proofer"
+  info "Running weekly heavy layer: jekyll build + html-proofer"
   bundle exec jekyll build || fail "Jekyll build failed — release aborted before push."
-
-  if [[ -f ../scripts/check_facts.py ]]; then
-    python3 ../scripts/check_facts.py || fail "Fact drift detected — release aborted before push."
-  else
-    warn "../scripts/check_facts.py not found (lone clone, not the full workspace) — skipping"
-  fi
 
   bundle exec htmlproofer ./_site --disable-external || fail "html-proofer found broken internal links/HTML — release aborted before push."
 

@@ -11,7 +11,7 @@ Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site.
 | Path | Purpose |
 | --- | --- |
 | `en/privacy.md` · `tr/privacy.md` | Privacy policy |
-| `en/terms.md` · `tr/terms.md` | Terms of use (includes pre-purchase disclosure) |
+| `en/terms.md` · `tr/terms.md` | Terms of use |
 | `en/support.md` · `tr/support.md` | Support — must always contain a working contact method |
 | `index.md` | Root landing page linking to the six pages above |
 
@@ -27,9 +27,8 @@ Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site.
   declares "Data Not Collected"; these pages have to remain true alongside it.
   There is no server, no account and no telemetry — do not reintroduce that
   language.
-- **The two purchase sentences in `terms.md` are verbatim-locked** to the app's
-  `pro_storeAccountNotice` string and the store listing. Change one, change all
-  three.
+- **The app is free.** No Pro, purchase, refund or per-file limit language.
+  The canon legal text lives in the app repo, `docs/HUKUK-METINLERI.md`.
 
 ## Local preview
 

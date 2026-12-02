@@ -8,7 +8,7 @@ page_key: privacy
 
 # Gizlilik Politikası
 
-<p class="page-meta">Son güncelleme: 1 Ağustos 2026</p>
+<p class="page-meta">Son güncelleme: 2 Aralık 2026</p>
 
 <div class="callout">
   <p><strong>Sade dille:</strong> SafeScribe tamamen cihazınızda çalışır. Kayıtlarınız ve metinleriniz telefonunuzda oluşturulur, telefonunuzda saklanır, telefonunuzda silinir. Hiçbir yere yüklenmezler; çünkü yüklenecek bir SafeScribe sunucusu yoktur. Hesap yok, giriş yok, analitik yok.</p>
@@ -22,20 +22,19 @@ Hiçbir şey.
 
 ## Verileriniz nerede duruyor
 
-Kayıtlar, metinler ve ayarlar yalnızca cihazınızda, uygulamanın özel alanında saklanır. İşletim sisteminin kendi şifrelemesiyle (iOS Data Protection) korunur ve iTunes, Finder ile iCloud yedeklerinin dışında tutulur — yani bir yedekle bile cihazdan çıkmazlar.
+Kayıtlar, metinler ve ayarlar yalnızca cihazınızda, uygulamanın özel alanında saklanır. iOS'ta da Android'de de yedeklerin dışında tutulur; yani bir yedekle bile cihazdan çıkmazlar. iOS'ta ayrıca işletim sisteminin kendi şifrelemesiyle (iOS Data Protection) korunur.
 
 Uygulamayı silmek bunları da siler. Dilerseniz tek tek metinleri ya da **Ayarlar → Tüm Verileri Sil** ile hepsini birden silebilirsiniz. Bizde hiçbir kopyası olmadığı için cihazınızdaki silme işlemi nihaidir — bizim silecek bir şeyimiz kalmaz.
 
 ## Uygulama interneti ne zaman kullanır
 
-Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Telefonu uçak moduna alıp çalıştırabilirsiniz. Tam olarak iki istisna vardır ve hiçbiri sesinizle ilgili değildir:
+Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Telefonu uçak moduna alıp çalıştırabilirsiniz. Tam olarak bir istisna vardır ve sesinizle ilgili değildir:
 
 | Amaç | Ne oluyor |
 | --- | --- |
-| Konuşma modelinin indirilmesi | Uygulamayı ilk kullandığınızda konuşma tanıma modeli (yaklaşık 874 MB) Hugging Face üzerinden indirilir. Her indirmede olduğu gibi, sunucu IP adresinizi görebilir. Sizinle veya kayıtlarınızla ilgili hiçbir bilgi gönderilmez. |
-| SafeScribe Pro satın alımı | Tamamen Apple tarafından yürütülür. Ödeme bilgilerinizi hiç görmeyiz. Bu işlem Apple'ın gizlilik politikasına tabidir. |
+| Konuşma modelinin indirilmesi | Uygulamayı ilk kullandığınızda konuşma tanıma modeli (yaklaşık 874 MB) Hugging Face üzerinden indirilir. Her indirmede olduğu gibi, sunucu IP adresinizi görebilir; o bağlantı için Hugging Face'in gizlilik politikası geçerlidir. Sizinle veya kayıtlarınızla ilgili hiçbir bilgi gönderilmez. |
 
-Uygulamanın her yapısı, bu iki yolun dışında herhangi bir yerde ağ kodu belirirse kırılan otomatik bir kapıdan geçer. Yukarıdaki iddia söz değil, mekanik olarak zorlanan bir kuraldır.
+Uygulamanın her yapısı, bu tek yolun dışında herhangi bir yerde ağ kodu belirirse kırılan otomatik bir kapıdan geçer. Yukarıdaki iddia söz değil, mekanik olarak zorlanan bir kuraldır.
 
 ## Göndermeyi seçebileceğiniz hata raporu
 
@@ -45,11 +44,22 @@ Otomatik çökme raporlaması yoktur. Bir sorun yaşarsanız **Ayarlar → Hata 
 
 Destek için bize e-posta yazarsanız, yazdıklarınız sıradan bir e-posta kutusuna ulaşır. Yalnızca size yanıt verebilmek için gereken süre boyunca saklarız ve talebiniz üzerine sileriz. Hakkınızda herhangi bir şey elimizde bulunduran tek durum budur.
 
-## KVKK
+## Bunun anlamı
 
-SafeScribe, Türkiye'de yerleşik bağımsız bir geliştirici tarafından geliştirilmektedir.
+SafeScribe, Türkiye'de yerleşik bağımsız bir geliştirici tarafından geliştirilmektedir. Uygulama ücretsizdir; içinde hiçbir şey satılmaz, dolayısıyla ödeme ya da satın alma verisi de yoktur.
 
-Sesiniz ve metinleriniz yalnızca kendi cihazınızda işlendiği ve bize hiç iletilmediği için, tarafımızca bir kişisel veri işleme faaliyeti gerçekleşmemekte ve bu içerik bakımından **veri sorumlusu sıfatımız doğmamaktadır**. Tek istisna, yukarıda anlatılan ve tamamen sizin başlattığınız, talebiniz üzerine silinen destek yazışmalarıdır.
+Sesiniz ve metinleriniz yalnızca kendi cihazınızda işlendiği ve bize hiç iletilmediği için, uygulama üzerinden kişisel verinizi almıyor, saklamıyor ya da başka bir biçimde işlemiyoruz. Bu nedenle **değerlendirmemiz odur ki** bu içerik bakımından veri sorumlusu sıfatımız doğmamaktadır. Bu, tamamen cihaz üstü bir tasarıma ilişkin kendi değerlendirmemizdir; hukuki görüş değildir ve ilgili mevzuattan doğan haklarınızı sınırlamaz. Tek istisna, yukarıda anlatılan ve tamamen sizin başlattığınız, talebiniz üzerine silinen destek yazışmalarıdır.
+
+## Haklarınız, erişemediğimiz bir cihazda
+
+Verinizin bizde bir kopyası yok; dolayısıyla teslim edeceğimiz, düzelteceğimiz ya da sileceğimiz bir şey de yok. Haklarınız uygulamada, kendi cihazınızda kullanılır:
+
+- **Erişim ve taşınabilirlik:** **Ayarlar → Tümünü dışa aktar**, metinlerinizi sizin kontrolünüzdeki bir dosyaya yazar.
+- **Silme:** **Ayarlar → Tüm Verileri Sil**, kayıtları, metinleri ve kuyruktaki işleri cihazdan kaldırır. Uygulamayı silmek de aynı sonucu verir.
+- **Düzeltme:** uygulama metinleri düzenlemez. Dışa aktardığınız ya da kopyaladığınız metni dilediğiniz düzenleyicide düzeltebilirsiniz.
+- **İtiraz ve sınırlama:** bizim yürüttüğümüz bir işleme olmadığı için itiraz edilecek ya da sınırlanacak bir işleme yoktur.
+
+Buna rağmen hakkınızda kişisel veri tuttuğumuzu düşünüyorsanız [safescribeai@gmail.com](mailto:safescribeai@gmail.com) adresine yazın; bir ay içinde yanıt veririz. AEA ya da Birleşik Krallık'taysanız ulusal denetim otoritenize (Birleşik Krallık'ta Information Commissioner's Office), Türkiye'deyseniz Kişisel Verileri Koruma Kurumu'na şikâyette bulunma hakkınız da vardır.
 
 ## Çocuklar
 
@@ -57,7 +67,7 @@ SafeScribe yetişkinlere (18+) yöneliktir. Uygulamayı bilerek çocuklara yöne
 
 ## SafeScribe nerede sunuluyor
 
-SafeScribe, Avrupa Ekonomik Alanı ve Birleşik Krallık'ta sunulmamaktadır.
+SafeScribe dünya genelinde sunulur; Avrupa Ekonomik Alanı (AEA) ve Birleşik Krallık dâhildir. GDPR, UK GDPR ya da KVKK sizin bakımınızdan uygulanıyorsa, yukarıdaki haklar bölümü bu tür bir uygulamada hakların nasıl işlediğini anlatır.
 
 ## Değişiklikler
 

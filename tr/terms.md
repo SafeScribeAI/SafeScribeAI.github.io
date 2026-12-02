@@ -1,14 +1,14 @@
 ---
 layout: default
 title: SafeScribe — Kullanım Koşulları
-description: SafeScribe kullanım koşulları ve satın alma şartları.
+description: SafeScribe kullanım koşulları.
 lang: tr
 page_key: terms
 ---
 
 # Kullanım Koşulları
 
-<p class="page-meta">Son güncelleme: 1 Ağustos 2026</p>
+<p class="page-meta">Son güncelleme: 2 Aralık 2026</p>
 
 SafeScribe'ı kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.
 
@@ -22,20 +22,9 @@ SafeScribe, kayıtlarınızdaki konuşmayı tamamen cihazınızda metne dönüş
 
 **Çıktıya güvenmeden önce kontrol edin.** Tıbbi, hukuki, mali veya sonuç doğuran başka kararlarda SafeScribe çıktısını, metni sesle kendiniz karşılaştırmadan tek kayıt olarak kullanmayın.
 
-## Ücretsiz sürüm ve SafeScribe Pro
+## Ücret
 
-Ücretsiz sürüm dosya başına en fazla 10 dakikayı yazıya dönüştürür. Tüm özellikler ücretsiz sürümde de açıktır; tek fark dosya başına süre sınırıdır.
-
-SafeScribe Pro, dosya başına sınırı kaldıran **tek seferlik bir satın almadır**. Abonelik değildir ve yenilenmez.
-
-<div class="callout">
-  <p><strong>Satın almadan önce bilmeniz gereken iki şey:</strong></p>
-  <p>Satın almanız mağaza hesabınıza bağlıdır. App Store ile Google Play arasında taşınmaz.</p>
-</div>
-
-Uygulamayı yeniden kurarsanız veya aynı mağaza hesabıyla yeni bir cihaz kurarsanız, **Satın alımları geri yükle** ile Pro'yu ek ücret ödemeden yeniden açabilirsiniz.
-
-İade işlemleri, satın aldığınız mağaza tarafından o mağazanın politikasına göre yürütülür. Apple adına iade yapamayız.
+SafeScribe ücretsizdir. Konuşmacı ayrımı dâhil her özellik herkese açıktır. Uygulamada hiçbir şey satılmaz ve abonelik yoktur.
 
 ## Model indirmesi
 
@@ -47,17 +36,17 @@ Kayıtlarınız ve metinleriniz size aittir. Cihazınızda kalırlar; bize hiç 
 
 ## Erişilebilirlik ve değişiklikler
 
-Uygulamayı güncelleyebiliriz; özellikler zamanla değişebilir veya kaldırılabilir. SafeScribe, Avrupa Ekonomik Alanı ve Birleşik Krallık'ta sunulmamaktadır.
+Uygulamayı güncelleyebiliriz; özellikler zamanla değişebilir veya kaldırılabilir. SafeScribe dünya genelinde sunulur; Avrupa Ekonomik Alanı ve Birleşik Krallık dâhildir.
 
 ## Garanti ve sorumluluk
 
 SafeScribe, hukuken izin verilen ölçüde, hiçbir garanti verilmeksizin "olduğu gibi" sunulur.
 
-Bu koşullardaki hiçbir hüküm, kanunen sınırlandırılmasına veya kaldırılmasına izin verilmeyen sorumluluğu sınırlandırmaz ya da kaldırmaz — ağır kusur ve kasıttan doğan sorumluluk dâhil. Bu koşullardaki bildirimlerin amacı, satın almadan önce karar verebilmeniz için uygulamanın ne yapıp ne yapmadığını açıkça anlatmaktır.
+Bu koşullardaki hiçbir hüküm, kanunen sınırlandırılmasına veya kaldırılmasına izin verilmeyen sorumluluğu sınırlandırmaz ya da kaldırmaz — ağır kusur ve kasıttan doğan sorumluluk dâhil. Bu koşullardaki bildirimlerin amacı, ona dayanıp dayanmayacağınıza karar verebilmeniz için uygulamanın ne yapıp ne yapmadığını açıkça anlatmaktır. İkamet ettiğiniz ülkedeki emredici tüketici hakları etkilenmez.
 
 ## Uygulanacak hukuk
 
-Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir.
+Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Tüketici iseniz ikamet ettiğiniz ülkenin emredici tüketici korumaları uygulanmaya devam eder; bu madde sizi o korumalardan yoksun bırakmaz.
 
 ## İletişim
 

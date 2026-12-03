@@ -7,7 +7,7 @@ lang: en
 
 # SafeScribe
 
-SafeScribe turns speech into text entirely on your phone. Your audio never leaves your device: there is no server and no account. It keeps working in airplane mode.
+SafeScribe turns speech into text entirely on your device. Your audio never leaves your device: there is no server and no account. It keeps working in airplane mode.
 
 - Record, or import audio you already have
 - Speech recognition in around 99 languages, Turkish and English included
@@ -21,7 +21,7 @@ The first launch downloads the speech model once (about 866 MB). After that, tra
 
 ## Türkçe
 
-SafeScribe konuşmayı tamamen telefonunuzda yazıya dönüştürür. Sesiniz cihazınızdan hiç çıkmaz: sunucu yok, hesap yok. Uçak modunda da çalışır.
+SafeScribe konuşmayı tamamen cihazınızda yazıya dönüştürür. Sesiniz cihazınızdan hiç çıkmaz: sunucu yok, hesap yok. Uçak modunda da çalışır.
 
 - Kaydedin ya da elinizdeki ses dosyasını aktarın
 - Türkçe ve İngilizce dâhil yaklaşık 99 dilde konuşma tanıma

@@ -37,7 +37,7 @@ Evet. Her özellik herkese açıktır. Satın alınacak bir şey ve abonelik yok
 
 ### Metinde hatalar var.
 
-Otomatik konuşma tanıma kusursuz değildir. Daha net bir kayıt doğruluğu artırır: telefonu konuşana yaklaştırın, ortam gürültüsünü azaltın, kişilerin üst üste konuşmasından kaçının. Otomatik algılama yerine ses dilini elle seçmek de yardımcı olur.
+Otomatik konuşma tanıma kusursuz değildir. Daha net bir kayıt doğruluğu artırır: cihazı konuşana yaklaştırın, ortam gürültüsünü azaltın, kişilerin üst üste konuşmasından kaçının. Otomatik algılama yerine ses dilini elle seçmek de yardımcı olur.
 
 ### Verilerimi nasıl silerim?
 

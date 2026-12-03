@@ -37,7 +37,7 @@ Yes. Every feature is available to everyone. There is nothing to buy and no subs
 
 ### The transcript has mistakes.
 
-Automatic speech recognition is imperfect. Accuracy improves with a clearer recording: hold the phone closer to the speaker, reduce background noise, and avoid people talking over each other. Setting the audio language explicitly instead of auto-detect also helps.
+Automatic speech recognition is imperfect. Accuracy improves with a clearer recording: hold the device closer to the speaker, reduce background noise, and avoid people talking over each other. Setting the audio language explicitly instead of auto-detect also helps.
 
 ### How do I delete my data?
 

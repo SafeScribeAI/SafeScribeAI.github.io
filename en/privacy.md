@@ -11,7 +11,7 @@ page_key: privacy
 <p class="page-meta">Last updated: 2 December 2026</p>
 
 <div class="callout">
-  <p><strong>In plain language:</strong> SafeScribe runs entirely on your device. Your recordings and transcripts are created, stored and deleted on your phone. They are never uploaded anywhere, because there is no SafeScribe server to upload them to. There is no account, no sign-in and no analytics.</p>
+  <p><strong>In plain language:</strong> SafeScribe runs entirely on your device. Your recordings and transcripts are created, stored and deleted on your device. They are never uploaded anywhere, because there is no SafeScribe server to upload them to. There is no account, no sign-in and no analytics.</p>
 </div>
 
 ## What we collect
@@ -30,7 +30,7 @@ Deleting the app removes them. You can also delete individual transcripts, or ev
 
 ## When the app uses the internet
 
-Transcription itself never uses the internet. You can put the phone in airplane mode and it still works. There is exactly one exception, and it does not involve your audio:
+Transcription itself never uses the internet. It still works in airplane mode. There is exactly one exception, and it does not involve your audio:
 
 | Purpose | What happens |
 | --- | --- |

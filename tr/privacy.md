@@ -11,7 +11,7 @@ page_key: privacy
 <p class="page-meta">Son güncelleme: 2 Aralık 2026</p>
 
 <div class="callout">
-  <p><strong>Sade dille:</strong> SafeScribe tamamen cihazınızda çalışır. Kayıtlarınız ve metinleriniz telefonunuzda oluşturulur, telefonunuzda saklanır, telefonunuzda silinir. Hiçbir yere yüklenmezler; çünkü yüklenecek bir SafeScribe sunucusu yoktur. Hesap yok, giriş yok, analitik yok.</p>
+  <p><strong>Sade dille:</strong> SafeScribe tamamen cihazınızda çalışır. Kayıtlarınız ve metinleriniz cihazınızda oluşturulur, cihazınızda saklanır, cihazınızda silinir. Hiçbir yere yüklenmezler; çünkü yüklenecek bir SafeScribe sunucusu yoktur. Hesap yok, giriş yok, analitik yok.</p>
 </div>
 
 ## Ne topluyoruz
@@ -30,7 +30,7 @@ Uygulamayı silmek bunları da siler. Dilerseniz tek tek metinleri ya da **Ayarl
 
 ## Uygulama interneti ne zaman kullanır
 
-Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Telefonu uçak moduna alıp çalıştırabilirsiniz. Tam olarak bir istisna vardır ve sesinizle ilgili değildir:
+Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Uçak modunda da çalışır. Tam olarak bir istisna vardır ve sesinizle ilgili değildir:
 
 | Amaç | Ne oluyor |
 | --- | --- |

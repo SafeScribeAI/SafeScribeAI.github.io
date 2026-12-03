@@ -34,7 +34,7 @@ Transcription itself never uses the internet. You can put the phone in airplane 
 
 | Purpose | What happens |
 | --- | --- |
-| Downloading the speech model | The first time you use the app, it downloads the speech recognition model (about 866 MB) from Hugging Face; if Hugging Face cannot be reached, it downloads the same files from GitHub. Like any download, the host that sends the files can see your IP address; that provider's privacy policy applies to the connection. No information about you or your recordings is sent. |
+| Downloading the speech model | The first time you use the app, it downloads the speech recognition model (about 866 MB) from Hugging Face; if Hugging Face cannot be reached, it downloads the same files from GitHub. Translation is optional: if you turn it on, the app downloads one more model (about 1.3 GB) the same way, and the translation itself runs on your device. Like any download, the host that sends the files can see your IP address; that provider's privacy policy applies to the connection. No information about you or your recordings is sent. |
 
 Every build of the app is checked by an automated gate that fails if network code appears anywhere outside this one path. The claim above is enforced mechanically, not just promised.
 

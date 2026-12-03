@@ -34,7 +34,7 @@ Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Telefonu uçak modun
 
 | Amaç | Ne oluyor |
 | --- | --- |
-| Konuşma modelinin indirilmesi | Uygulamayı ilk kullandığınızda konuşma tanıma modeli (yaklaşık 866 MB) Hugging Face üzerinden indirilir; Hugging Face'e ulaşılamazsa aynı dosyalar GitHub'dan indirilir. Her indirmede olduğu gibi, dosyayı gönderen sunucu IP adresinizi görebilir; o bağlantı için o sağlayıcının gizlilik politikası geçerlidir. Sizinle veya kayıtlarınızla ilgili hiçbir bilgi gönderilmez. |
+| Konuşma modelinin indirilmesi | Uygulamayı ilk kullandığınızda konuşma tanıma modeli (yaklaşık 866 MB) Hugging Face üzerinden indirilir; Hugging Face'e ulaşılamazsa aynı dosyalar GitHub'dan indirilir. Çeviri isteğe bağlıdır: açarsanız uygulama bir model daha (yaklaşık 1,3 GB) aynı yoldan indirir; çevirinin kendisi cihazınızda yapılır. Her indirmede olduğu gibi, dosyayı gönderen sunucu IP adresinizi görebilir; o bağlantı için o sağlayıcının gizlilik politikası geçerlidir. Sizinle veya kayıtlarınızla ilgili hiçbir bilgi gönderilmez. |
 
 Uygulamanın her yapısı, bu tek yolun dışında herhangi bir yerde ağ kodu belirirse kırılan otomatik bir kapıdan geçer. Yukarıdaki iddia söz değil, mekanik olarak zorlanan bir kuraldır.
 

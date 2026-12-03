@@ -47,6 +47,10 @@ Metinleri listeden tek tek silebilir ya da **Ayarlar → Tüm Verileri Sil** ile
 
 Yazıya dönüştürme, temelindeki Whisper modelinin dillerini destekler — Türkçe ve İngilizce dâhil yaklaşık 99 dil. Uygulama arayüzü Türkçe ve İngilizcedir.
 
+### Metni çevirebilir miyim?
+
+Evet. Bir metni açın, menüden **Çevir**'i seçin ve dili belirleyin (yaklaşık 100 dil sunulur). Çeviri cihazınızda yapılır ve kendi modelini ister (yaklaşık 1,3 GB); modeli o ekrandan bir kez indirir, isterseniz oradan silersiniz. Çeviriyi makine üretir, hata içerebilir.
+
 ## Sorun bildirme
 
 Bir şey bozuksa lütfen şunlarla birlikte bize yazın:

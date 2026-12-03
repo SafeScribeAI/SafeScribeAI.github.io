@@ -47,6 +47,10 @@ Delete individual transcripts from the list, or remove everything at once from *
 
 Transcription supports the languages of the underlying Whisper model — roughly 99, including Turkish and English. The app interface itself is in English and Turkish.
 
+### Can I translate a transcript?
+
+Yes. Open a transcript, choose **Translate** from the menu and pick a language (around 100 are offered). Translation runs on your device and needs its own model (about 1.3 GB), which you download once from that screen and can delete there. Translations are produced by a machine and can contain errors.
+
 ## Reporting a problem
 
 If something is broken, please email us with:

@@ -4,7 +4,8 @@ SafeScribe's legal and support pages, served via GitHub Pages at
 `https://safescribeai.github.io/`.
 
 This site exists for one reason: Apple requires a reachable Support URL and a
-Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site.
+Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site:
+the root page says in a few lines what the app does, and nothing more.
 
 ## Pages
 
@@ -13,7 +14,7 @@ Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site.
 | `en/privacy.md` · `tr/privacy.md` | Privacy policy |
 | `en/terms.md` · `tr/terms.md` | Terms of use |
 | `en/support.md` · `tr/support.md` | Support — must always contain a working contact method |
-| `index.md` | Root landing page linking to the six pages above |
+| `index.md` | Root page: what the app does (EN + TR) and links to the six pages above |
 
 ## Rules
 

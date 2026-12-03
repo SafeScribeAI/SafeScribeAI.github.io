@@ -17,7 +17,7 @@ section were deleted rather than rewritten.
 
 | Path | Purpose |
 | --- | --- |
-| `index.md` | Root landing, links to all six pages |
+| `index.md` | Root page: what the app does (EN + TR), links to all six pages. Every claim on it must also be true in the store description |
 | `en/`, `tr/` | `privacy.md`, `terms.md`, `support.md` in each |
 | `_layouts/default.html` | The only layout; nav + footer + language switch |
 | `assets/css/style.css` | ~130 lines, light/dark, no JS |

@@ -8,7 +8,7 @@ page_key: privacy
 
 # Gizlilik Politikası
 
-<p class="page-meta">Son güncelleme: 2 Aralık 2026</p>
+<p class="page-meta">Son güncelleme: 3 Aralık 2026</p>
 
 <div class="callout">
   <p><strong>Sade dille:</strong> SafeScribe tamamen cihazınızda çalışır. Kayıtlarınız ve metinleriniz cihazınızda oluşturulur, cihazınızda saklanır, cihazınızda silinir. Hiçbir yere yüklenmezler; çünkü yüklenecek bir SafeScribe sunucusu yoktur. Hesap yok, giriş yok, analitik yok.</p>
@@ -30,13 +30,14 @@ Uygulamayı silmek bunları da siler. Dilerseniz tek tek metinleri ya da **Ayarl
 
 ## Uygulama interneti ne zaman kullanır
 
-Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Uçak modunda da çalışır. Tam olarak bir istisna vardır ve sesinizle ilgili değildir:
+Yazıya dönüştürmenin kendisi interneti hiç kullanmaz. Uçak modunda da çalışır. Uygulama internete yalnız aşağıdaki iki durumda dosya indirmek için çıkar; sesinizi ya da metinlerinizi hiçbir zaman göndermez:
 
 | Amaç | Ne oluyor |
 | --- | --- |
 | Konuşma modelinin indirilmesi | Uygulamayı ilk kullandığınızda konuşma tanıma modeli (yaklaşık 866 MB) Hugging Face üzerinden indirilir; Hugging Face'e ulaşılamazsa aynı dosyalar GitHub'dan indirilir. Çeviri isteğe bağlıdır: açarsanız uygulama bir model daha (yaklaşık 1,3 GB) aynı yoldan indirir; çevirinin kendisi cihazınızda yapılır. Her indirmede olduğu gibi, dosyayı gönderen sunucu IP adresinizi görebilir; o bağlantı için o sağlayıcının gizlilik politikası geçerlidir. Sizinle veya kayıtlarınızla ilgili hiçbir bilgi gönderilmez. |
+| Yapıştırdığınız bağlantıdaki dosyanın indirilmesi | Yalnız **Bağlantıdan** seçeneğini seçip bir ses ya da video dosyasının adresini yapıştırırsanız. Uygulama yalnız o dosyayı o adresten indirir ve açtığınız bir dosya gibi cihazınızda yazıya dönüştürür. Dışarı yalnız o adrese yapılan istek çıkar; adres saklanmaz, günlüğe yazılmaz ve bize hiç ulaşmaz. İndirdiğiniz site isteği ve IP adresinizi görür; o sitenin kendi koşulları ve gizlilik politikası geçerlidir. Dosyayı indirme ve kullanma hakkınız olduğundan emin olun. |
 
-Uygulamanın her yapısı, bu tek yolun dışında herhangi bir yerde ağ kodu belirirse kırılan otomatik bir kapıdan geçer. Yukarıdaki iddia söz değil, mekanik olarak zorlanan bir kuraldır.
+Uygulamanın her yapısı, bu iki indirme yolunun dışında herhangi bir yerde ağ kodu belirirse kırılan otomatik bir kapıdan geçer. Yukarıdaki iddia söz değil, mekanik olarak zorlanan bir kuraldır.
 
 ## Göndermeyi seçebileceğiniz hata raporu
 

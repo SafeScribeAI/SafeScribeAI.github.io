@@ -21,11 +21,11 @@ No. Transcription runs entirely on your device. You can turn on airplane mode an
 
 ### Why is there a large download the first time?
 
-Speech recognition needs a model file (about 866 MB). It downloads once and stays on your device. Use Wi‑Fi if you can — the app warns you before downloading over mobile data.
+Speech recognition needs an AI model (about 866 MB). It downloads once and stays on your device. Use Wi‑Fi if you can — the app warns you before downloading over mobile data.
 
 ### The download failed or stopped partway.
 
-Reopen **Settings → Transcription model** and start it again. Downloads resume where they left off; you do not pay for the same bytes twice. If it keeps failing, check that you have roughly 1 GB of free space.
+Reopen **Settings → AI models** and start it again. Downloads resume where they left off; you do not pay for the same bytes twice. If it keeps failing, check that you have roughly 1 GB of free space.
 
 ### Do I need an account?
 
@@ -49,7 +49,7 @@ Transcription supports the languages of the underlying Whisper model — roughly
 
 ### Can I translate a transcript?
 
-Yes. Open a transcript, choose **Translate** from the menu and pick a language (around 100 are offered). Translation runs on your device and needs its own model (about 1.3 GB), which you download once from that screen and can delete there. Translations are produced by a machine and can contain errors.
+Yes. Open a transcript, choose **Translate** from the menu and pick a language (around 100 are offered). Translation runs on your device and needs its own AI model (about 1.3 GB), which you download once from that screen and can delete there. Translations are produced by a machine and can contain errors.
 
 ## Reporting a problem
 

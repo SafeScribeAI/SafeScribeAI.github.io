@@ -15,7 +15,7 @@ SafeScribe turns speech into text entirely on your device. Your audio never leav
 - Export as plain text, SRT, WebVTT or PDF
 - Free. No ads, no purchases, no data collection
 
-The first launch downloads the speech model once (about 866 MB). After that, transcription needs no connection.
+The first launch downloads the speech recognition AI model once (about 866 MB). After that, transcription needs no connection.
 
 [Privacy Policy](/en/privacy) · [Terms of Use](/en/terms) · [Support](/en/support)
 
@@ -29,6 +29,6 @@ SafeScribe konuşmayı tamamen cihazınızda yazıya dönüştürür. Sesiniz ci
 - Düz metin, SRT, WebVTT veya PDF olarak dışa aktarın
 - Ücretsiz. Reklam, satın alma ve veri toplama yok
 
-İlk açılışta konuşma modeli bir kez indirilir (yaklaşık 866 MB). Sonrasında yazıya dönüştürme bağlantı istemez.
+İlk açılışta konuşma tanıma için yapay zeka modeli bir kez indirilir (yaklaşık 866 MB). Sonrasında yazıya dönüştürme bağlantı istemez.
 
 [Gizlilik Politikası](/tr/privacy) · [Kullanım Koşulları](/tr/terms) · [Destek](/tr/support)

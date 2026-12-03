@@ -26,9 +26,9 @@ SafeScribe converts speech in your recordings into text, entirely on your device
 
 SafeScribe is free. Every feature, including speaker separation, is available to everyone. Nothing is sold in the app and there is no subscription.
 
-## The model download
+## The AI model download
 
-SafeScribe needs a one-time download of its speech recognition model (about 866 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan. Translation is optional and needs one more download (about 1.3 GB); after that it needs no connection either. Translations are produced by a machine and can contain errors.
+SafeScribe needs a one-time download of its speech recognition AI model (about 866 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan. Translation is optional and needs one more download (about 1.3 GB); after that it needs no connection either. Translations are produced by a machine and can contain errors.
 
 You can also download an audio or video file from a link you paste. You are responsible for having the right to download and use that file.
 

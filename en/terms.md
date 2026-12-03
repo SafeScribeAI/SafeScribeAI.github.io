@@ -8,7 +8,7 @@ page_key: terms
 
 # Terms of Use
 
-<p class="page-meta">Last updated: 2 December 2026</p>
+<p class="page-meta">Last updated: 3 December 2026</p>
 
 By using SafeScribe you agree to these terms. If you do not agree, please do not use the app.
 
@@ -29,6 +29,8 @@ SafeScribe is free. Every feature, including speaker separation, is available to
 ## The model download
 
 SafeScribe needs a one-time download of its speech recognition model (about 866 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan. Translation is optional and needs one more download (about 1.3 GB); after that it needs no connection either. Translations are produced by a machine and can contain errors.
+
+You can also download an audio or video file from a link you paste. You are responsible for having the right to download and use that file.
 
 ## Your content
 

@@ -8,7 +8,7 @@ page_key: privacy
 
 # Privacy Policy
 
-<p class="page-meta">Last updated: 2 December 2026</p>
+<p class="page-meta">Last updated: 3 December 2026</p>
 
 <div class="callout">
   <p><strong>In plain language:</strong> SafeScribe runs entirely on your device. Your recordings and transcripts are created, stored and deleted on your device. They are never uploaded anywhere, because there is no SafeScribe server to upload them to. There is no account, no sign-in and no analytics.</p>
@@ -30,13 +30,14 @@ Deleting the app removes them. You can also delete individual transcripts, or ev
 
 ## When the app uses the internet
 
-Transcription itself never uses the internet. It still works in airplane mode. There is exactly one exception, and it does not involve your audio:
+Transcription itself never uses the internet. It still works in airplane mode. The app goes online only to download files, in the two cases below, and it never sends your audio or your transcripts:
 
 | Purpose | What happens |
 | --- | --- |
 | Downloading the speech model | The first time you use the app, it downloads the speech recognition model (about 866 MB) from Hugging Face; if Hugging Face cannot be reached, it downloads the same files from GitHub. Translation is optional: if you turn it on, the app downloads one more model (about 1.3 GB) the same way, and the translation itself runs on your device. Like any download, the host that sends the files can see your IP address; that provider's privacy policy applies to the connection. No information about you or your recordings is sent. |
+| Downloading a file from a link you paste | Only if you choose **From a link** and paste the address of an audio or video file. The app downloads that one file from that address and transcribes it on your device, like a file you open. Only the request for that address goes out; the address is not stored or logged, and we never receive it. The site you download from sees the request and your IP address; its own terms and privacy policy apply. Make sure you may download and use the file. |
 
-Every build of the app is checked by an automated gate that fails if network code appears anywhere outside this one path. The claim above is enforced mechanically, not just promised.
+Every build of the app is checked by an automated gate that fails if network code appears anywhere outside these two download paths. The claim above is enforced mechanically, not just promised.
 
 ## The error report you can choose to send
 

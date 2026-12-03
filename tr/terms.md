@@ -8,7 +8,7 @@ page_key: terms
 
 # Kullanım Koşulları
 
-<p class="page-meta">Son güncelleme: 2 Aralık 2026</p>
+<p class="page-meta">Son güncelleme: 3 Aralık 2026</p>
 
 SafeScribe'ı kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.
 
@@ -29,6 +29,8 @@ SafeScribe ücretsizdir. Konuşmacı ayrımı dâhil her özellik herkese açık
 ## Model indirmesi
 
 SafeScribe'ın yazıya dönüştürme yapabilmesi için konuşma tanıma modelini bir kez indirmesi gerekir (yaklaşık 866 MB). Bu indirme internet bağlantısı ister ve mobil veri planınızda ücrete yol açabilir. Çeviri isteğe bağlıdır ve bir indirme daha ister (yaklaşık 1,3 GB); sonrasında o da bağlantı istemez. Çeviriyi makine üretir, hata içerebilir.
+
+Yapıştırdığınız bir bağlantıdan ses ya da video dosyası da indirebilirsiniz. O dosyayı indirme ve kullanma hakkınızın olması sizin sorumluluğunuzdadır.
 
 ## İçeriğiniz
 

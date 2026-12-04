@@ -21,11 +21,11 @@ Hayır. Yazıya dönüştürme tamamen cihazınızda çalışır. Uçak modunu a
 
 ### İlk açılışta neden büyük bir indirme var?
 
-Konuşma tanıma için bir model dosyası gerekiyor (yaklaşık 866 MB). Bir kez iner ve cihazınızda kalır. Mümkünse Wi‑Fi kullanın — uygulama mobil veriyle indirmeden önce sizi uyarır.
+Konuşma tanıma için bir yapay zeka modeli gerekiyor (yaklaşık 866 MB). Bir kez iner ve cihazınızda kalır. Mümkünse Wi‑Fi kullanın — uygulama mobil veriyle indirmeden önce sizi uyarır.
 
 ### İndirme başarısız oldu veya yarıda kaldı.
 
-**Ayarlar → Yazıya dönüştürme modeli**'ni açıp yeniden başlatın. İndirme kaldığı yerden devam eder; aynı veriyi iki kez indirmezsiniz. Sürekli başarısız oluyorsa yaklaşık 1 GB boş alanınız olduğundan emin olun.
+**Ayarlar → Yapay zeka modelleri** ekranını açıp yeniden başlatın. İndirme kaldığı yerden devam eder; aynı veriyi iki kez indirmezsiniz. Sürekli başarısız oluyorsa yaklaşık 1 GB boş alanınız olduğundan emin olun.
 
 ### Hesap açmam gerekiyor mu?
 
@@ -49,7 +49,7 @@ Yazıya dönüştürme, temelindeki Whisper modelinin dillerini destekler — T�
 
 ### Metni çevirebilir miyim?
 
-Evet. Bir metni açın, menüden **Çevir**'i seçin ve dili belirleyin (yaklaşık 100 dil sunulur). Çeviri cihazınızda yapılır ve kendi modelini ister (yaklaşık 1,3 GB); modeli o ekrandan bir kez indirir, isterseniz oradan silersiniz. Çeviriyi makine üretir, hata içerebilir.
+Evet. Bir metni açın, menüden **Çevir**'i seçin ve dili belirleyin (yaklaşık 100 dil sunulur). Çeviri cihazınızda yapılır ve kendi yapay zeka modelini ister (yaklaşık 1,3 GB); onu o ekrandan bir kez indirir, isterseniz oradan silersiniz. Çeviriyi makine üretir, hata içerebilir.
 
 ## Sorun bildirme
 

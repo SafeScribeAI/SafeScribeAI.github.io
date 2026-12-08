@@ -24,7 +24,7 @@ SafeScribe, kayıtlarınızdaki konuşmayı tamamen cihazınızda metne dönüş
 
 ## Ücret
 
-SafeScribe ücretsizdir. Konuşmacı ayrımı dâhil her özellik herkese açıktır. Uygulamada hiçbir şey satılmaz ve abonelik yoktur.
+SafeScribe ücretsizdir. Konuşmacı belirleme dâhil her özellik herkese açıktır. Uygulamada hiçbir şey satılmaz ve abonelik yoktur.
 
 ## Yapay zeka modelinin indirilmesi
 

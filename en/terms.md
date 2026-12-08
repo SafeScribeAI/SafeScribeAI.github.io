@@ -24,7 +24,7 @@ SafeScribe converts speech in your recordings into text, entirely on your device
 
 ## Price
 
-SafeScribe is free. Every feature, including speaker separation, is available to everyone. Nothing is sold in the app and there is no subscription.
+SafeScribe is free. Every feature, including speaker identification, is available to everyone. Nothing is sold in the app and there is no subscription.
 
 ## The AI model download
 

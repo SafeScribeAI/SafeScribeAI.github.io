@@ -11,7 +11,7 @@ SafeScribe turns speech into text entirely on your device. Your audio never leav
 
 - Record, or import audio you already have
 - Speech recognition in around 99 languages, Turkish and English included
-- Speaker separation: see who said what
+- Speaker identification: see who said what
 - Export as plain text, SRT, WebVTT or PDF
 - Free. No ads, no purchases, no data collection
 
@@ -25,7 +25,7 @@ SafeScribe konuşmayı tamamen cihazınızda yazıya dönüştürür. Sesiniz ci
 
 - Kaydedin ya da elinizdeki ses dosyasını aktarın
 - Türkçe ve İngilizce dâhil yaklaşık 99 dilde konuşma tanıma
-- Konuşmacı ayrımı: kimin ne dediğini görün
+- Konuşmacı belirleme: kimin ne dediğini görün
 - Düz metin, SRT, WebVTT veya PDF olarak dışa aktarın
 - Ücretsiz. Reklam, satın alma ve veri toplama yok
 

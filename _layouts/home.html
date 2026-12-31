@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{% assign t = site.data.home[page.lang] %}{% assign app = site.data.app %}
+{% if page.lang == 'tr' %}{% assign price = app.price_tr %}{% else %}{% assign price = app.price_en %}{% endif %}
+<section class="hero">
+  <div>
+    <h1>{{ t.h1 }}</h1>
+    <p class="lead">{{ t.lead }}</p>
+    {% if app.play_url != "" %}<p><a class="button" href="{{ app.play_url }}">{{ t.play }}</a></p>{% else %}<p class="soon">{{ t.soon }}</p>{% endif %}
+  </div>
+  <figure class="sheet">
+    <div class="wave" aria-hidden="true">{% for h in (1..36) %}<i></i>{% endfor %}</div>
+    <p class="sheet-title">{{ t.example_title }} <span>{{ t.example_meta }}</span></p>
+    <dl>{% for line in t.example %}
+      <dt class="s{{ line[0] }}">{{ line[1] }}</dt><dd>{{ line[2] }}</dd>{% endfor %}
+    </dl>
+    <figcaption>{{ t.example_label }}</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>{{ t.does_title }}</h2>
+  <dl class="does">{% for d in t.does %}
+    <div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd></div>{% endfor %}{% if app.ships.summary %}
+    <div><dt>{{ t.summary[0] }}</dt><dd>{{ t.summary[1] }}</dd></div>{% endif %}
+  </dl>
+</section>
+
+<section class="dark">
+  <h2>{{ t.privacy_title }}</h2>
+  <p>{{ t.privacy }}</p>
+  <p><a href="{{ '/' | append: page.lang | append: '/privacy/' | relative_url }}">{{ t.privacy_link }}</a></p>
+</section>
+
+<section>
+  <h2>{{ t.price_title }}</h2>
+  <div class="prices">
+    <div><h3>{{ t.price_free_title }}</h3><p>{{ t.price_free }}</p></div>
+    <div><h3>{{ t.price_pro_title }}</h3><p class="amount">{{ price }} <span>{{ t.price_once }}</span></p><p>{{ t.price_pro }}</p></div>
+  </div>
+  <p class="quiet">{{ t.price_note }}</p>
+</section>
+
+<section>
+  <h2>{{ t.limits_title }}</h2>
+  <p>{{ t.limits }}</p>
+</section>

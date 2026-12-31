@@ -1,64 +1,59 @@
 ---
 layout: default
-title: SafeScribe — Support
-description: Get help with SafeScribe. Contact, troubleshooting and answers to common questions.
+title: "Support: SafeScribe"
+description: Get help with SafeScribe, and answers to common questions.
 lang: en
 page_key: support
 ---
-
+{% assign app = site.data.app %}{% assign ships = app.ships %}{% capture mail %}[{{ site.support_email }}](mailto:{{ site.support_email }}){% endcapture %}
 # Support
 
-<div class="callout">
-  <p><strong>Email us:</strong> <a href="mailto:safescribeai@gmail.com">safescribeai@gmail.com</a></p>
-  <p>Write in English or Turkish. We usually reply within a few business days. Please include your app version and operating system version — <strong>Settings → Share error log</strong> puts them in a report for you, and it contains no audio and no transcript text.</p>
+<div class="callout" markdown="1">
+**Write to us:** {{ mail }}
+
+English or Turkish is fine. Tell us what you did, what happened, and whether it happens every time. **Settings → Report a problem** in the app prepares an email with your app version; it contains no audio and no transcript.
 </div>
 
-## Common questions
+## Buying and paying
 
-### Does my audio go to a server?
+### What is free?
 
-No. Transcription runs entirely on your device. You can turn on airplane mode and it still works. There is no SafeScribe server.
+Your first {{ app.free_recordings }} recordings, with every feature. After that, recordings of up to {{ app.free_minutes }} minute stay free. For longer ones you buy SafeScribe Pro once. There is no subscription.
 
-### Why is there a large download the first time?
+### I bought Pro, but the app does not show it.
 
-Speech recognition needs an AI model (about 866 MB). It downloads once and stays on your device. Use Wi‑Fi if you can — the app warns you before downloading over mobile data.
+Check that the Play Store is signed in with the account you bought it with, then restore the purchase in the app. If that does not help, send us your order number. It starts with GPA and is in the email from Google Play.
 
-### The download failed or stopped partway.
+### How do I get a refund?
 
-Reopen **Settings → AI models** and start it again. Downloads resume where they left off; you do not pay for the same bytes twice. If it keeps failing, check that you have roughly 1 GB of free space.
+Within 48 hours, use the [Google Play refund page](https://support.google.com/googleplay/answer/15574897). After that, write to us with your order number.
 
-### Do I need an account?
+## Using the app
 
-No. SafeScribe has no accounts, no sign-in and no password to lose.
+### Is my audio sent anywhere?
 
-### Is SafeScribe free?
+No. The work happens on your device. Once the AI models are downloaded, you can switch on airplane mode and try it.
 
-Yes. Every feature is available to everyone. There is nothing to buy and no subscription.
+### Why does it download something first?
 
-### The transcript has mistakes.
+The app needs AI models to understand speech. It shows the size before it starts, and the models stay on your device. Use Wi-Fi if you can.
 
-Automatic speech recognition is imperfect. Accuracy improves with a clearer recording: hold the device closer to the speaker, reduce background noise, and avoid people talking over each other. Setting the audio language explicitly instead of auto-detect also helps.
+### The download stopped.
+
+Open **Settings → AI models** and start it again. It continues where it left off. If it keeps failing, check your free space.
+
+### The text has mistakes.
+
+Put the device closer to the speaker, avoid background noise, and try not to talk at the same time. Choosing the spoken language yourself also helps. You can fix the text in the app with **Correct text**.
+
+### Which languages can it write?
+
+Turkish, English, German, French, Spanish and many more. The app shows the full list.
+
+### How do I move to a new phone?
+
+{% if ships.backup %}Make a backup in **Settings** on the old phone and restore it on the new one.{% else %}Your recordings are not in the phone's automatic backup. On the old phone, use **Settings → Export everything** and keep the files. They open as normal text and audio files; the app cannot load them back as recordings.{% endif %} Your purchase moves with your Google account.
 
 ### How do I delete my data?
 
-Delete individual transcripts from the list, or remove everything at once from **Settings → Delete All Data**. Deleting the app also removes everything. We never hold a copy.
-
-### Which languages are supported?
-
-Transcription supports the languages of the underlying Whisper model — roughly 99, including Turkish and English. The app interface itself is in English and Turkish.
-
-### Can I translate a transcript?
-
-Yes. Open a transcript, choose **Translate** from the menu and pick a language (around 100 are offered). Translation runs on your device and needs its own AI model (about 1.3 GB), which you download once from that screen and can delete there. Translations are produced by a machine and can contain errors.
-
-## Reporting a problem
-
-If something is broken, please email us with:
-
-1. What you did, and what happened instead
-2. Whether it happens every time
-3. The diagnostic report from **Settings → Share error log**
-
-## Contact
-
-[safescribeai@gmail.com](mailto:safescribeai@gmail.com)
+Delete a single recording from the list, or everything with **Settings → Delete all data**. {% if ships.recently_deleted %}Deleted recordings stay in **Recently deleted** for 30 days unless you remove them there.{% else %}This cannot be undone.{% endif %}

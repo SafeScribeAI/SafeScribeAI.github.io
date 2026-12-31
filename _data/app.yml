@@ -1,0 +1,17 @@
+# Facts that appear on more than one page. Change them here, never in a page.
+#
+# A switch under `ships` turns on the text about that feature on every page.
+# Turn it on only when the feature is in the released app.
+price_en: "$14.99"
+price_tr: "499,99 TL"
+free_recordings: 5
+free_minutes: 1
+
+# Google Play address of the app. Empty = the pages say it is not out yet.
+play_url: ""
+
+ships:
+  summary: false          # summary and to-do list per person
+  backup: false           # optional backup file made by the user
+  recently_deleted: false # deleted recordings wait 30 days
+  voice_id: false         # recognise a person by voice, off by default

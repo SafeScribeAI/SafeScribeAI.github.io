@@ -1,81 +1,73 @@
 ---
 layout: default
-title: SafeScribe — Privacy Policy
-description: SafeScribe collects no data. Your audio never leaves your device.
+title: "Privacy policy: SafeScribe"
+description: SafeScribe turns speech into text on your device. Your audio and your texts are not sent to us.
 lang: en
 page_key: privacy
 ---
+{% assign app = site.data.app %}{% assign ships = app.ships %}{% capture mail %}[{{ site.support_email }}](mailto:{{ site.support_email }}){% endcapture %}
+# Privacy policy
 
-# Privacy Policy
+<p class="page-meta">Last updated: 31 December 2026</p>
 
-<p class="page-meta">Last updated: 3 December 2026</p>
-
-<div class="callout">
-  <p><strong>In plain language:</strong> SafeScribe runs entirely on your device. Your recordings and transcripts are created, stored and deleted on your device. They are never uploaded anywhere, because there is no SafeScribe server to upload them to. There is no account, no sign-in and no analytics.</p>
+<div class="callout" markdown="1">
+**In short:** your recordings and texts are made and kept on your device. We run no server that receives them. There is no account, no advertising and no usage tracking. If you buy SafeScribe Pro, Google Play handles the payment.
 </div>
 
-## What we collect
+## What we receive
 
-Nothing.
+**From the app: nothing.** Your recordings, your texts, how you use the app and crash reports are not sent to us. We do not ask for your name, email address or phone number.
 
-We do not operate a server that receives your content. We do not collect analytics, usage statistics, advertising identifiers or crash reports. We do not ask you to create an account, and we never see your name, email address or phone number unless you choose to write to us for support.
+**We learn something about you in only two cases:** when you buy SafeScribe Pro, and when you write to us. Both are explained below.
 
-## Where your data lives
+## Where your recordings and texts are kept
 
-Recordings, transcripts and settings are stored on your device only, in the app's private storage. They are excluded from backups on both iOS and Android, so they do not travel off the device even in a backup. On iOS they also carry the operating system's own encryption (iOS Data Protection).
+They are kept in the app's private storage on your device. The app leaves them out of the automatic backups of iOS and Android. On iOS, the system's own encryption (Data Protection) also covers them.
 
-The app keeps the audio you transcribe, so you can listen back while you read and transcribe again later. You can turn this off in **Settings → Keep audio**, and you can delete the audio of any transcript at any time; deleting a transcript deletes its audio too.
+The app keeps the audio so you can listen while you read. You can turn this off in **Settings → Keep audio**, or delete the audio of a single recording.
+{% if ships.backup %}
+**Backup is your choice.** It is off until you turn it on. The app then makes an encrypted copy and saves it in the place you pick. If you pick a cloud service, the encrypted copy is stored with that company and its privacy policy applies. We do not receive the copy or the key.
+{% endif %}{% if ships.voice_id %}
+**Recognising people by voice is your choice.** It is off until you turn it on. The app then keeps a voice print of the people you name, only on your device, and you can delete it with one tap. A voice print can count as biometric data, so get the person's permission first.
+{% endif %}
+## Deleting
 
-Deleting the app removes them. You can also delete individual transcripts, or everything at once from **Settings → Delete All Data**. Because we never receive a copy, deletion on your device is final — there is nothing left for us to erase.
-
+You can delete a single recording, or everything with **Settings → Delete all data**. Removing the app deletes its data too. We hold no copy.
+{% if ships.recently_deleted %}
+A deleted recording first moves to **Recently deleted** and is removed for good after 30 days. You can remove it from there right away.
+{% endif %}
 ## When the app uses the internet
 
-Transcription itself never uses the internet. It still works in airplane mode. The app goes online only to download files, in the two cases below, and it never sends your audio or your transcripts:
+Turning speech into text, telling speakers apart and translating all work without a connection. Your audio and texts are not sent in any of these cases:
 
-| Purpose | What happens |
-| --- | --- |
-| Downloading the AI models | The first time you use the app, it downloads the speech recognition AI models (about 866 MB) from GitHub and Hugging Face: the transcription model only from GitHub, the speaker models from Hugging Face, or from GitHub if Hugging Face cannot be reached. Translation is optional: if you turn it on, the app downloads one more AI model (about 1.3 GB) the same way, and the translation itself runs on your device. Like any download, the host that sends the files can see your IP address; that provider's privacy policy applies to the connection. No information about you or your recordings is sent. |
-| Downloading a file from a link you paste | Only if you choose **From a link** and paste the address of an audio or video file. The app downloads that one file from that address and transcribes it on your device, like a file you open. Only the request for that address goes out; the address is not stored or logged, and we never receive it. The site you download from sees the request and your IP address; its own terms and privacy policy apply. Make sure you may download and use the file. |
+- **Downloading AI models.** The app downloads the models it needs from GitHub and Hugging Face. As with any download, that company sees your IP address, and its own privacy policy applies.
+- **Downloading a file from a link you paste.** The app fetches that one file from that address. The site sees the request and your IP address. We do not receive the address, and the app does not keep it.
+- **Google Play.** On Android, the Play Store on your device checks for updates and handles purchases. Google's payment library, which every app selling through Google Play has to include, may send technical data about how it is working to Google. It does not contain your recordings or texts.
 
-Every build of the app is checked by an automated gate that fails if network code appears anywhere outside these two download paths. The claim above is enforced mechanically, not just promised.
+## If you buy SafeScribe Pro
 
-## The error report you can choose to send
+Google Play takes the payment. We do not see your card or bank details. Google shows us an order record, such as the order number, product, date, amount, and the buyer's country or region. We use it to provide the purchase, answer refund requests and keep the accounts the law requires, and we keep it for as long as tax law requires. What Google does with your data is explained in the [Google Privacy Policy](https://policies.google.com/privacy).
 
-There is no automatic crash reporting. If something goes wrong, you can open **Settings → Share error log** and send a diagnostic report yourself, choosing the recipient. That report contains your app version, operating system version and recent error messages. It contains no audio and no transcript text, and file paths and other identifiers are removed before it is written.
+## If you write to us
 
-## Support correspondence
+We receive what you write and your email address, and use them only to answer you. We keep the message only as long as that takes and delete it earlier if you ask. The mailbox is provided by Google (Gmail), so messages may be stored outside your country.
 
-If you email us for support, we receive whatever you write, in an ordinary email inbox. We use it only to answer the request you sent us, which is also the legal ground for handling it. We keep it only as long as that takes, and we delete it on request. The inbox is provided by Google (Gmail), so your message is stored on that provider's servers, which may be outside your country. This is the only situation in which we hold anything about you at all.
+**Settings → Report a problem** opens an email draft. You choose what goes into it, and nothing is sent until you send it. The report contains no audio and no transcript.
 
-## What this means
+## Your rights
 
-SafeScribe is developed by an independent developer based in Türkiye. The app is free; nothing is sold in it, so no payment or purchase data exists.
+Your recordings and texts are on your device, so you use your rights over them there: **Settings → Export everything** gives you a copy, **Correct text** lets you fix a text, and **Delete all data** erases it.
 
-Because your audio and transcripts are processed only on your own device and are never transmitted to us, we do not receive, store or otherwise process your personal data through the app. Our assessment is therefore that we do not act as a data controller (*veri sorumlusu*) for that content. This is our assessment of a fully on-device design; it is not legal advice, and it does not limit any right you have under applicable law. The single exception is the support correspondence described above, which you initiate and which we delete on request.
+For an order record or a message you sent us, you can ask to see it, correct it, delete it, limit its use or object to it. Write to {{ mail }} and we will answer within one month. We may have to keep a record that the law requires.
 
-## Your rights, on a device we cannot reach
+Because your recordings and texts never reach us, our assessment is that we are not the data controller for them. We are the controller for the order records we use and for support messages. This is our own assessment, not legal advice, and it does not limit your rights.
 
-We hold no copy of your data, so there is nothing for us to hand over, correct or delete. In practice your rights are exercised on your own device:
+If you are not satisfied, you can complain to your data protection authority: in the EEA your national authority, in the UK the Information Commissioner's Office, in Türkiye the Personal Data Protection Authority (KVKK).
 
-- **Access and portability:** **Settings → Export everything** writes your transcripts and kept audio to files you control.
-- **Erasure:** **Settings → Delete All Data** removes recordings, transcripts and queued jobs from the device. Deleting the app removes them as well.
-- **Rectification:** open a transcript and choose **Correct text** to fix it in the app. An exported or copied transcript is also yours to correct in any editor.
-- **Objection and restriction:** there is no processing by us to object to or restrict.
+## Who we are
 
-If you believe we nevertheless hold personal data about you, write to [safescribeai@gmail.com](mailto:safescribeai@gmail.com) and we will respond within one month. If you are in the EEA or the UK you may also lodge a complaint with your national supervisory authority (in the UK, the Information Commissioner's Office); in Türkiye, with the Personal Data Protection Authority (KVKK Kurumu).
+SafeScribe is made by an independent developer in Türkiye. The seller's legal name and address are shown on the app's Google Play page. The app is for adults (18+) and is offered worldwide, including the EEA and the United Kingdom.
 
-## Children
+If this policy changes, the date at the top changes too.
 
-SafeScribe is intended for adults (18+). We do not knowingly direct the app at children.
-
-## Where SafeScribe is offered
-
-SafeScribe is offered worldwide, including the European Economic Area (EEA) and the United Kingdom. Where the GDPR, the UK GDPR or the Turkish data protection law (KVKK) applies to you, the rights section above explains how they work for an app of this kind.
-
-## Changes
-
-If this policy changes, the date at the top changes with it.
-
-## Contact
-
-Privacy questions, or a request to delete support correspondence: [safescribeai@gmail.com](mailto:safescribeai@gmail.com)
+Contact: {{ mail }}

@@ -21,8 +21,8 @@ Built by GitHub Pages from `main`: merging to `main` publishes the site.
   the only data that reaches us.
 - **English and Turkish change together.** Legal text is written by hand, not machine translated.
 - **No personal details.** The seller's name and address are on the Google Play page only.
-- **Domain:** `safescribe.dev` (Cloudflare). GitHub redirects the old `github.io` addresses to it, so
-  automatic renewal must stay on. If the domain is ever lost, remove it in the repository's Pages
+- **Domain:** set in the repository's Pages setting. GitHub redirects the old `github.io` addresses to it,
+  so automatic renewal must stay on. If the domain is ever lost, remove it in the repository's Pages
   setting and the `github.io` addresses work again.
 
 ## On release day

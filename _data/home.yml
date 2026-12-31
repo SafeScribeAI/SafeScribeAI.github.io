@@ -1,0 +1,64 @@
+en:
+  h1: "Just talk. It becomes text."
+  lead: "Record a meeting, a lecture or a thought, and SafeScribe writes it down on your device. Your audio is not uploaded, and there is no account to create."
+  play: "Get it on Google Play"
+  soon: "Coming to Google Play. iPhone version later."
+  example_label: "Example transcript"
+  example_title: "Budget meeting"
+  example_meta: "3 people"
+  example:
+    - [1, "Ayşe", "Good morning. Shall we start with the budget?"]
+    - [2, "Mert", "Yes. Spending was five percent over plan."]
+    - [1, "Ayşe", "Is that the rent for the new branch?"]
+    - [3, "Elif", "Rent and equipment. I can bring the full table."]
+  does_title: "What it does"
+  does:
+    - ["Writes what was said", "Record in the app, open an audio or video file, or paste a link to one. Turkish, English, German, French, Spanish and many more languages."]
+    - ["Shows who said it", "In a conversation, each person's words are kept apart. Give them names and they stay in the text."]
+    - ["Translates", "Turn a transcript into another language, also on your device."]
+    - ["Sends it where you need it", "Copy it, or share it as text, PDF, Markdown or subtitles (SRT, VTT)."]
+  summary: ["Sums up long talks", "A short summary, the decisions, and a to-do list for each person."]
+  privacy_title: "Your recordings stay with you"
+  privacy: "The work happens on your phone, so there is no SafeScribe server holding your audio. Once the AI models are downloaded, you can switch on airplane mode and it still works. No ads and no usage tracking."
+  privacy_link: "Read the privacy policy"
+  price_title: "Pay once, no subscription"
+  price_free_title: "Free"
+  price_free: "Your first 5 recordings are free with everything included. After that, recordings of up to 1 minute stay free for good."
+  price_pro_title: "SafeScribe Pro"
+  price_once: "one time"
+  price_pro: "Record longer than a minute as often as you like. The price can differ by country; Google Play shows yours before you pay."
+  price_note: "What you have already written down stays readable, shareable and yours, whether you buy or not."
+  limits_title: "Good to know"
+  limits: "Speech recognition makes mistakes, more so with noise or people talking at once. Check important text against the audio, which you can play back in the app."
+tr:
+  h1: "Konuşun, yazıya dönüşsün."
+  lead: "Toplantıyı, dersi ya da aklınıza geleni kaydedin, SafeScribe cihazınızda yazıya döksün. Sesiniz internete yüklenmez, hesap açmanız gerekmez."
+  play: "Google Play'den indirin"
+  soon: "Yakında Google Play'de. iPhone sürümü daha sonra."
+  example_label: "Örnek metin"
+  example_title: "Bütçe toplantısı"
+  example_meta: "3 kişi"
+  example:
+    - [1, "Ayşe", "Günaydın. Önce bütçeye bakalım mı?"]
+    - [2, "Mert", "Olur. Harcamalar planın yüzde beş üstünde."]
+    - [1, "Ayşe", "Nedeni yeni şubenin kirası mı?"]
+    - [3, "Elif", "Kira ve ekipman. Ayrıntılı tabloyu getirebilirim."]
+  does_title: "Neler yapar"
+  does:
+    - ["Söyleneni yazar", "Uygulamada kaydedin, ses ya da video dosyası açın veya dosyanın bağlantısını yapıştırın. Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve daha birçok dil."]
+    - ["Kimin söylediğini gösterir", "Karşılıklı konuşmada herkesin sözü ayrı durur. Kişilere ad verin, metinde öyle görünsün."]
+    - ["Çevirir", "Metni başka bir dile çevirir, bu da cihazınızda olur."]
+    - ["İstediğiniz yere gönderir", "Kopyalayın ya da metin, PDF, Markdown veya altyazı (SRT, VTT) olarak paylaşın."]
+  summary: ["Uzun konuşmayı özetler", "Kısa bir özet, alınan kararlar ve kişi kişi yapılacaklar listesi."]
+  privacy_title: "Kayıtlarınız sizde kalır"
+  privacy: "Bütün iş telefonunuzda yapılır, bu yüzden sesinizi tutan bir SafeScribe sunucusu yoktur. Yapay zeka modelleri indikten sonra uçak modunda da çalışır. Reklam yok, ne yaptığınızın takibi yok."
+  privacy_link: "Gizlilik politikasını okuyun"
+  price_title: "Bir kez ödeyin, abonelik yok"
+  price_free_title: "Ücretsiz"
+  price_free: "İlk 5 kaydınızda her şey açıktır. Sonrasında 1 dakikaya kadar kayıtlar hep ücretsizdir."
+  price_pro_title: "SafeScribe Pro"
+  price_once: "bir kez"
+  price_pro: "Bir dakikadan uzun kayıtları istediğiniz kadar yapın. Fiyat ülkeye göre değişebilir; Google Play ödemeden önce sizinkini gösterir."
+  price_note: "Satın alsanız da almasanız da, yazıya dökülmüş metinleriniz sizindir: okur, paylaşır, silersiniz."
+  limits_title: "Bilmenizde yarar var"
+  limits: "Konuşma tanıma hata yapar; gürültüde ve aynı anda konuşulduğunda daha çok yapar. Önemli metni sesle karşılaştırın, sesi uygulamada dinleyebilirsiniz."

@@ -1,35 +1,35 @@
-# SafeScribeAI.github.io
+# SafeScribe website
 
-SafeScribe's legal and support pages, served via GitHub Pages at
-`https://safescribeai.github.io/`.
+Home page, support, privacy policy and terms for SafeScribe, in English and Turkish.
+Built by GitHub Pages from `main`: merging to `main` publishes the site.
 
-This site exists for one reason: Apple requires a reachable Support URL and a
-Privacy Policy URL, and a reviewer opens both. It is **not** a marketing site:
-the root page says in a few lines what the app does, and nothing more.
+## Where things are
 
-## Pages
-
-| Path | Purpose |
+| Path | What |
 | --- | --- |
-| `en/privacy.md` · `tr/privacy.md` | Privacy policy |
-| `en/terms.md` · `tr/terms.md` | Terms of use |
-| `en/support.md` · `tr/support.md` | Support — must always contain a working contact method |
-| `index.md` | Root page: what the app does (EN + TR) and links to the six pages above |
+| `_data/app.yml` | Price, free limits, Google Play address, and a switch for each feature that is not released yet |
+| `_data/home.yml` | Home page text, English and Turkish |
+| `index.md`, `tr/index.md` | The two home pages (layout `_layouts/home.html`) |
+| `en/`, `tr/` | `privacy.md`, `terms.md`, `support.md` |
+| `_config.yml` | `support_email`, the one contact address on every page |
 
 ## Rules
 
-- **No custom domain.** Every URL entered into a store console must be a
-  `safescribeai.github.io` URL, so that nothing breaks if a domain lapses.
-  `safescribe.dev` was retired on 2026-08-01.
-- **One support address:** `safescribeai@gmail.com`. It appears in the footer
-  and on the support page and must stay reachable for as long as the app is
-  listed.
-- **The site may never contradict the App Store privacy declaration.** The app
-  declares "Data Not Collected"; these pages have to remain true alongside it.
-  There is no server, no account and no telemetry — do not reintroduce that
-  language.
-- **The app is free.** No Pro, purchase, refund or per-file limit language.
-  The canon legal text lives in the app repo, `docs/HUKUK-METINLERI.md`.
+- **Only released features.** A feature under `ships` in `_data/app.yml` stays `false` until it is in
+  the released app. No accuracy or speed claims without a measurement.
+- **Privacy text matches the app and the store declarations.** Order records and support messages are
+  the only data that reaches us.
+- **English and Turkish change together.** Legal text is written by hand, not machine translated.
+- **No personal details.** The seller's name and address are on the Google Play page only.
+- **Domain:** set in the repository's Pages setting. GitHub redirects the old `github.io` addresses to it,
+  so automatic renewal must stay on. If the domain is ever lost, remove it in the repository's Pages
+  setting and the `github.io` addresses work again.
+
+## On release day
+
+1. Set `play_url` in `_data/app.yml`.
+2. Turn on the `ships` switches for what is in the release.
+3. Check the date at the top of the privacy policy and the terms.
 
 ## Local preview
 

@@ -1,6 +1,12 @@
 title: SafeScribe
-description: Fully on-device transcription. Your audio never leaves your device — there is no server and no account.
-url: https://safescribeai.github.io
+description: Speech to text on your device. No upload, no account, no subscription.
+# No `url` here on purpose: GitHub Pages fills it in from the repository's Pages
+# setting, so page addresses follow the custom domain without an edit.
+
+# The one support address. Every page reads it from here; change it only after the
+# new address has received a test message.
+support_email: safescribeai@gmail.com
+
 markdown: kramdown
 
 # Uzantısız adresler: en/privacy.md -> /en/privacy/ (varsayılan /en/privacy.html).

@@ -1,56 +1,42 @@
+{% if page.lang == 'tr' %}{% assign home = '/tr/' %}{% assign other = 'en' %}{% else %}{% assign home = '/' %}{% assign other = 'tr' %}{% endif %}{% assign base = '/' | append: page.lang %}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="icon" href="{{ '/safescribe.svg' | relative_url }}" type="image/svg+xml">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.page_key == 'home' %}<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+  <link rel="alternate" hreflang="tr" href="{{ '/tr/' | absolute_url }}">{% elsif page.page_key %}<link rel="alternate" hreflang="en" href="{{ '/en/' | append: page.page_key | append: '/' | absolute_url }}">
+  <link rel="alternate" hreflang="tr" href="{{ '/tr/' | append: page.page_key | append: '/' | absolute_url }}">{% endif %}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/assets/og-image.png' | absolute_url }}">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="{{ '/assets/fonts/manrope-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <a class="skip" href="#main">{% if page.lang == 'tr' %}İçeriğe geç{% else %}Skip to content{% endif %}</a>
-
   <header class="site-head">
-    <a class="brand" href="{{ '/' | append: page.lang | append: '/privacy' | relative_url }}">
-      <img src="{{ '/safescribe.svg' | relative_url }}" alt="" width="26" height="26">
-      <span>SafeScribe</span>
-    </a>
-    <nav aria-label="{% if page.lang == 'tr' %}Sayfalar{% else %}Pages{% endif %}">
-      <a href="{{ '/' | append: page.lang | append: '/privacy' | relative_url }}"
-         {% if page.page_key == 'privacy' %}aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Gizlilik{% else %}Privacy{% endif %}</a>
-      <a href="{{ '/' | append: page.lang | append: '/terms' | relative_url }}"
-         {% if page.page_key == 'terms' %}aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Koşullar{% else %}Terms{% endif %}</a>
-      <a href="{{ '/' | append: page.lang | append: '/support' | relative_url }}"
-         {% if page.page_key == 'support' %}aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Destek{% else %}Support{% endif %}</a>
-    </nav>
+    <a class="brand" href="{{ home | relative_url }}"><img src="{{ '/safescribe.svg' | relative_url }}" alt="" width="30" height="30">SafeScribe</a>
+    {% if page.page_key %}<a class="lang" lang="{{ other }}" hreflang="{{ other }}" href="{% if page.page_key == 'home' %}{% if other == 'tr' %}{{ '/tr/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}{% else %}{{ '/' | append: other | append: '/' | append: page.page_key | append: '/' | relative_url }}{% endif %}">{% if other == 'tr' %}Türkçe{% else %}English{% endif %}</a>{% endif %}
   </header>
-
-  <main id="main">
+  <main id="main"{% if page.page_key != 'home' %} class="text"{% endif %}>
     {{ content }}
   </main>
-
   <footer class="site-foot">
-    <p>
-      {% if page.lang == 'tr' %}İletişim{% else %}Contact{% endif %}:
-      <a href="mailto:safescribeai@gmail.com">safescribeai@gmail.com</a>
-    </p>
-    {% if page.page_key %}
-    <p class="langs">
-      <a href="{{ '/en/' | append: page.page_key | relative_url }}"
-         {% if page.lang == 'en' %}aria-current="true"{% endif %}>English</a>
-      <span aria-hidden="true">·</span>
-      <a href="{{ '/tr/' | append: page.page_key | relative_url }}"
-         {% if page.lang == 'tr' %}aria-current="true"{% endif %}>Türkçe</a>
-    </p>
-    {% endif %}
+    <nav aria-label="{% if page.lang == 'tr' %}Sayfalar{% else %}Pages{% endif %}">
+      <a href="{{ base | append: '/support/' | relative_url }}"{% if page.page_key == 'support' %} aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Destek{% else %}Support{% endif %}</a>
+      <a href="{{ base | append: '/privacy/' | relative_url }}"{% if page.page_key == 'privacy' %} aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Gizlilik{% else %}Privacy{% endif %}</a>
+      <a href="{{ base | append: '/terms/' | relative_url }}"{% if page.page_key == 'terms' %} aria-current="page"{% endif %}>{% if page.lang == 'tr' %}Koşullar{% else %}Terms{% endif %}</a>
+    </nav>
+    <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>
   </footer>
 </body>
 </html>

@@ -1,55 +1,50 @@
 ---
 layout: default
-title: SafeScribe — Kullanım Koşulları
-description: SafeScribe kullanım koşulları.
+title: "Kullanım koşulları: SafeScribe"
+description: Ücret ve iade dâhil SafeScribe kullanım koşulları.
 lang: tr
 page_key: terms
 ---
+{% assign app = site.data.app %}{% assign ships = app.ships %}{% capture mail %}[{{ site.support_email }}](mailto:{{ site.support_email }}){% endcapture %}
+# Kullanım koşulları
 
-# Kullanım Koşulları
+<p class="page-meta">Son güncelleme: 31 Aralık 2026</p>
 
-<p class="page-meta">Son güncelleme: 3 Aralık 2026</p>
+SafeScribe'ı kullanarak bu koşulları kabul edersiniz. Uygulama yetişkinler (18+) içindir.
 
-SafeScribe'ı kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.
+## Uygulama ne yapar
 
-## Kimler için
+SafeScribe konuşmayı cihazınızda yazıya döker. Bir araçtır, profesyonel deşifre hizmeti değildir.
 
-SafeScribe 18 yaş ve üzeri yetişkinlere yöneliktir.
-
-## SafeScribe ne yapar
-
-SafeScribe, kayıtlarınızdaki konuşmayı tamamen cihazınızda metne dönüştürür. Bu bir araçtır; profesyonel deşifre hizmeti değildir. Otomatik konuşma tanıma hata yapar — doğruluk ses kalitesine, aksana, ortam gürültüsüne ve konuya göre değişir.
-
-**Çıktıya güvenmeden önce kontrol edin.** Tıbbi, hukuki, mali veya sonuç doğuran başka kararlarda SafeScribe çıktısını, metni sesle kendiniz karşılaştırmadan tek kayıt olarak kullanmayın.
+**Metne güvenmeden önce kontrol edin.** Konuşma tanıma, kişileri ayırma ve çeviri hata yapabilir{% if ships.summary %}; özet ve yapılacaklar da öyle{% endif %}. Sağlık, hukuk, para ya da başka önemli kararlarda metni sesle karşılaştırmadan tek kayıt olarak kullanmayın.
 
 ## Ücret
 
-SafeScribe ücretsizdir. Konuşmacı belirleme dâhil her özellik herkese açıktır. Uygulamada hiçbir şey satılmaz ve abonelik yoktur.
+- **Ücretsiz:** ilk {{ app.free_recordings }} kaydınızda ya da dosyanızda her özellik açıktır. Sonrasında {{ app.free_minutes }} dakikaya kadar kayıtlar ücretsiz kalır. Başarısız olan ya da konuşma bulunmayan kayıt sayılmaz.
+- **SafeScribe Pro:** daha uzun kayıtlar için bir kez satın alınır. Türkiye'de {{ app.price_tr }}, ABD'de {{ app.price_en }}. Google Play ülkenizdeki fiyatı gösterir, geçerli olan odur.
+- Abonelik yoktur, hiçbir şey kendiliğinden yenilenmez.
+- Elinizdeki metinler, satın alsanız da almasanız da size açık kalır.
 
-## Yapay zeka modelinin indirilmesi
+Pro, satın aldığınız Google hesabına bağlıdır. Aynı hesabı kullanan başka bir Android cihazda satın alımı geri yükleyebilirsiniz.
 
-SafeScribe'ın yazıya dönüştürme yapabilmesi için konuşma tanıma için yapay zeka modelini bir kez indirmesi gerekir (yaklaşık 866 MB). Bu indirme internet bağlantısı ister ve mobil veri planınızda ücrete yol açabilir. Çeviri isteğe bağlıdır ve bir indirme daha ister (yaklaşık 1,3 GB); sonrasında o da bağlantı istemez. Çeviriyi makine üretir, hata içerebilir.
+## İade
 
-Yapıştırdığınız bir bağlantıdan ses ya da video dosyası da indirebilirsiniz. O dosyayı indirme ve kullanma hakkınızın olması sizin sorumluluğunuzdadır.
+Ödemeyi Google Play alır. Satın aldıktan sonraki 48 saat içinde [Google Play iade sayfasından](https://support.google.com/googleplay/answer/15574897?hl=tr) Google'a başvurabilirsiniz. Sonrasında bize {{ mail }} adresinden yazın. Uygulama burada anlatıldığı gibi çalışmazsa yasal haklarınız geçerlidir, bu sayfadaki hiçbir şey onları sınırlamaz.
 
-## İçeriğiniz
+## İndirmeler
 
-Kayıtlarınız ve metinleriniz size aittir. Cihazınızda kalırlar; bize hiç ulaşmazlar ve üzerlerinde hak iddia etmeyiz. Kullandığınız sesi kaydetme ve yazıya dönüştürme hakkına sahip olmaktan — kanunun gerektirdiği hâllerde rıza almak dâhil — siz sorumlusunuz.
+Uygulama çalışabilmek için yapay zeka modelleri indirir ve boyutunu size gösterir. Mobil veri kullanırsanız operatörünüz ücret alabilir. Bağlantıdan dosya indiriyorsanız o dosyayı indirme ve kullanma hakkınız olmalıdır.
 
-## Erişilebilirlik ve değişiklikler
+## Kayıtlarınız
 
-Uygulamayı güncelleyebiliriz; özellikler zamanla değişebilir veya kaldırılabilir. SafeScribe dünya genelinde sunulur; Avrupa Ekonomik Alanı ve Birleşik Krallık dâhildir.
+Kayıtlarınız ve metinleriniz sizindir. Bize ulaşmaz, üzerlerinde hak iddia etmeyiz. Başkalarını kaydetmek izin gerektirebilir, bu izni almak sizin sorumluluğunuzdadır.
 
-## Garanti ve sorumluluk
+## Değişiklik, garanti ve sorumluluk
 
-SafeScribe, hukuken izin verilen ölçüde, hiçbir garanti verilmeksizin "olduğu gibi" sunulur.
-
-Bu koşullardaki hiçbir hüküm, kanunen sınırlandırılmasına veya kaldırılmasına izin verilmeyen sorumluluğu sınırlandırmaz ya da kaldırmaz — ağır kusur ve kasıttan doğan sorumluluk dâhil. Bu koşullardaki bildirimlerin amacı, ona dayanıp dayanmayacağınıza karar verebilmeniz için uygulamanın ne yapıp ne yapmadığını açıkça anlatmaktır. İkamet ettiğiniz ülkedeki emredici tüketici hakları etkilenmez.
+Uygulamayı güncelleyebiliriz, özellikler değişebilir. Uygulama, kanunun izin verdiği ölçüde olduğu gibi sunulur. Buradaki hiçbir şey, kast ve ağır kusur dâhil kanunun sınırlanmasına izin vermediği sorumluluğu kaldırmaz ya da sınırlamaz; emredici tüketici haklarınız aynen geçerlidir.
 
 ## Uygulanacak hukuk
 
-Bu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Tüketici iseniz ikamet ettiğiniz ülkenin emredici tüketici korumaları uygulanmaya devam eder; bu madde sizi o korumalardan yoksun bırakmaz.
+Türkiye hukuku uygulanır. Tüketiciyseniz yaşadığınız ülkenin emredici korumaları da geçerli kalır.
 
-## İletişim
-
-[safescribeai@gmail.com](mailto:safescribeai@gmail.com)
+İletişim: {{ mail }}

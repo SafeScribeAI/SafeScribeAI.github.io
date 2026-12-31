@@ -1,64 +1,59 @@
 ---
 layout: default
-title: SafeScribe — Destek
-description: SafeScribe için yardım. İletişim, sorun giderme ve sık sorulan sorular.
+title: "Destek: SafeScribe"
+description: SafeScribe için yardım ve sık sorulan sorular.
 lang: tr
 page_key: support
 ---
-
+{% assign app = site.data.app %}{% assign ships = app.ships %}{% capture mail %}[{{ site.support_email }}](mailto:{{ site.support_email }}){% endcapture %}
 # Destek
 
-<div class="callout">
-  <p><strong>Bize yazın:</strong> <a href="mailto:safescribeai@gmail.com">safescribeai@gmail.com</a></p>
-  <p>Türkçe veya İngilizce yazabilirsiniz. Genellikle birkaç iş günü içinde yanıtlıyoruz. Lütfen uygulama ve işletim sistemi sürümünüzü ekleyin — <strong>Ayarlar → Hata günlüğünü paylaş</strong> bunları sizin için bir rapora koyar; rapor ses ve transkript metni içermez.</p>
+<div class="callout" markdown="1">
+**Bize yazın:** {{ mail }}
+
+Türkçe ya da İngilizce yazabilirsiniz. Ne yaptığınızı, ne olduğunu ve her seferinde olup olmadığını anlatın. Uygulamadaki **Ayarlar → Sorun bildir**, sürüm bilginizle bir e-posta hazırlar; içinde ses ve metin bulunmaz.
 </div>
 
-## Sık sorulan sorular
+## Satın alma ve ödeme
 
-### Sesim bir sunucuya gidiyor mu?
+### Neler ücretsiz?
 
-Hayır. Yazıya dönüştürme tamamen cihazınızda çalışır. Uçak modunu açıp deneyebilirsiniz, yine çalışır. SafeScribe'ın sunucusu yoktur.
+İlk {{ app.free_recordings }} kaydınızda her özellik açıktır. Sonrasında {{ app.free_minutes }} dakikaya kadar kayıtlar ücretsiz kalır. Daha uzunları için SafeScribe Pro'yu bir kez alırsınız. Abonelik yoktur.
 
-### İlk açılışta neden büyük bir indirme var?
+### Pro aldım ama uygulamada görünmüyor.
 
-Konuşma tanıma için bir yapay zeka modeli gerekiyor (yaklaşık 866 MB). Bir kez iner ve cihazınızda kalır. Mümkünse Wi‑Fi kullanın — uygulama mobil veriyle indirmeden önce sizi uyarır.
+Play Store'da satın aldığınız hesabın açık olduğuna bakın, sonra uygulamada satın alımı geri yükleyin. Olmazsa sipariş numaranızı bize gönderin. Numara GPA ile başlar ve Google Play'den gelen e-postada yazar.
 
-### İndirme başarısız oldu veya yarıda kaldı.
+### Nasıl iade alırım?
 
-**Ayarlar → Yapay zeka modelleri** ekranını açıp yeniden başlatın. İndirme kaldığı yerden devam eder; aynı veriyi iki kez indirmezsiniz. Sürekli başarısız oluyorsa yaklaşık 1 GB boş alanınız olduğundan emin olun.
+İlk 48 saatte [Google Play iade sayfasını](https://support.google.com/googleplay/answer/15574897?hl=tr) kullanın. Sonrasında sipariş numaranızla bize yazın.
 
-### Hesap açmam gerekiyor mu?
+## Uygulamayı kullanma
 
-Hayır. SafeScribe'da hesap, giriş ve kaybedilecek parola yoktur.
+### Sesim bir yere gönderiliyor mu?
 
-### SafeScribe ücretsiz mi?
+Hayır. İş cihazınızda yapılır. Yapay zeka modelleri indikten sonra uçak modunu açıp deneyebilirsiniz.
 
-Evet. Her özellik herkese açıktır. Satın alınacak bir şey ve abonelik yoktur.
+### Neden önce bir şey indiriyor?
+
+Konuşmayı anlamak için yapay zeka modelleri gerekir. Uygulama başlamadan önce boyutu gösterir, modeller cihazınızda kalır. Mümkünse Wi-Fi kullanın.
+
+### İndirme yarıda kaldı.
+
+**Ayarlar → Yapay zeka modelleri**'ni açıp yeniden başlatın. Kaldığı yerden sürer. Yine olmazsa boş alanınıza bakın.
 
 ### Metinde hatalar var.
 
-Otomatik konuşma tanıma kusursuz değildir. Daha net bir kayıt doğruluğu artırır: cihazı konuşana yaklaştırın, ortam gürültüsünü azaltın, kişilerin üst üste konuşmasından kaçının. Otomatik algılama yerine ses dilini elle seçmek de yardımcı olur.
+Cihazı konuşana yaklaştırın, gürültüden uzak durun, aynı anda konuşmamaya çalışın. Konuşulan dili kendiniz seçmek de yardımcı olur. Metni uygulamada **Metni düzelt** ile düzeltebilirsiniz.
+
+### Hangi dilleri yazıya döker?
+
+Türkçe, İngilizce, Almanca, Fransızca, İspanyolca ve daha birçoğu. Tam liste uygulamadadır.
+
+### Yeni telefona nasıl geçerim?
+
+{% if ships.backup %}Eski telefonda **Ayarlar**'dan yedek alın, yenisinde geri yükleyin.{% else %}Kayıtlarınız telefonun otomatik yedeğinde bulunmaz. Eski telefonda **Ayarlar → Tümünü dışa aktar** ile dosyaları alıp saklayın. Bunlar sıradan metin ve ses dosyaları olarak açılır; uygulama onları kayıt olarak geri yükleyemez.{% endif %} Satın alımınız Google hesabınızla gelir.
 
 ### Verilerimi nasıl silerim?
 
-Metinleri listeden tek tek silebilir ya da **Ayarlar → Tüm Verileri Sil** ile hepsini birden kaldırabilirsiniz. Uygulamayı silmek de her şeyi siler. Bizde hiçbir kopyası bulunmaz.
-
-### Hangi diller destekleniyor?
-
-Yazıya dönüştürme, temelindeki Whisper modelinin dillerini destekler — Türkçe ve İngilizce dâhil yaklaşık 99 dil. Uygulama arayüzü Türkçe ve İngilizcedir.
-
-### Metni çevirebilir miyim?
-
-Evet. Bir metni açın, menüden **Çevir**'i seçin ve dili belirleyin (yaklaşık 100 dil sunulur). Çeviri cihazınızda yapılır ve kendi yapay zeka modelini ister (yaklaşık 1,3 GB); onu o ekrandan bir kez indirir, isterseniz oradan silersiniz. Çeviriyi makine üretir, hata içerebilir.
-
-## Sorun bildirme
-
-Bir şey bozuksa lütfen şunlarla birlikte bize yazın:
-
-1. Ne yaptınız, bunun yerine ne oldu
-2. Her seferinde olup olmadığı
-3. **Ayarlar → Hata günlüğünü paylaş** ile alınan tanı raporu
-
-## İletişim
-
-[safescribeai@gmail.com](mailto:safescribeai@gmail.com)
+Tek bir kaydı listeden, hepsini **Ayarlar → Tüm verileri sil** ile silersiniz. {% if ships.recently_deleted %}Silinen kayıtlar, oradan kaldırmazsanız 30 gün **Son silinenler**'de durur.{% else %}Bu geri alınamaz.{% endif %}

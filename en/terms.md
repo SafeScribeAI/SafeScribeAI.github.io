@@ -1,55 +1,50 @@
 ---
 layout: default
-title: SafeScribe — Terms of Use
-description: Terms of use for SafeScribe.
+title: "Terms of use: SafeScribe"
+description: The terms for using SafeScribe, including price and refunds.
 lang: en
 page_key: terms
 ---
+{% assign app = site.data.app %}{% assign ships = app.ships %}{% capture mail %}[{{ site.support_email }}](mailto:{{ site.support_email }}){% endcapture %}
+# Terms of use
 
-# Terms of Use
+<p class="page-meta">Last updated: 31 December 2026</p>
 
-<p class="page-meta">Last updated: 3 December 2026</p>
+By using SafeScribe you accept these terms. The app is for adults (18+).
 
-By using SafeScribe you agree to these terms. If you do not agree, please do not use the app.
+## What the app does
 
-## Who the app is for
+SafeScribe turns speech into text on your device. It is a tool, not a professional transcription service.
 
-SafeScribe is intended for adults aged 18 or over.
-
-## What SafeScribe does
-
-SafeScribe converts speech in your recordings into text, entirely on your device. It is a tool, not a professional transcription service. Automatic speech recognition makes mistakes — accuracy varies with audio quality, accent, background noise and subject matter.
-
-**Check the output before relying on it.** Do not use SafeScribe as the sole record for medical, legal, financial or other consequential decisions without reviewing the transcript against the audio yourself.
+**Check the text before you rely on it.** Speech recognition, telling speakers apart and translation make mistakes{% if ships.summary %}, and so do summaries and to-do lists{% endif %}. Do not use the text as the only record for medical, legal, financial or other important decisions without comparing it with the audio.
 
 ## Price
 
-SafeScribe is free. Every feature, including speaker identification, is available to everyone. Nothing is sold in the app and there is no subscription.
+- **Free:** your first {{ app.free_recordings }} recordings or files are free with every feature. After that, recordings of up to {{ app.free_minutes }} minute stay free. A recording that fails or contains no speech does not count.
+- **SafeScribe Pro:** a one-time purchase for longer recordings. It costs {{ app.price_en }} in the United States and {{ app.price_tr }} in Türkiye. Google Play shows the price for your country, and that price applies.
+- There is no subscription, and nothing renews by itself.
+- Texts you already have stay open to you whether you buy or not.
 
-## The AI model download
+Pro belongs to the Google account you bought it with. On another Android device with the same account, choose to restore the purchase.
 
-SafeScribe needs a one-time download of its speech recognition AI model (about 866 MB) before it can transcribe. This download requires an internet connection and may incur charges on a mobile data plan. Translation is optional and needs one more download (about 1.3 GB); after that it needs no connection either. Translations are produced by a machine and can contain errors.
+## Refunds
 
-You can also download an audio or video file from a link you paste. You are responsible for having the right to download and use that file.
+Google Play takes the payment. Within 48 hours of buying, you can ask Google for a refund on the [Google Play refund page](https://support.google.com/googleplay/answer/15574897). After that, write to us at {{ mail }}. If the app does not work as described here, your legal rights apply, and nothing on this page limits them.
 
-## Your content
+## Downloads
 
-Your recordings and transcripts are yours. They stay on your device; we never receive them and claim no rights over them. You are responsible for having the right to record and transcribe the audio you use, including obtaining consent where the law requires it.
+The app downloads AI models before it can work, and shows you the size. Your carrier may charge for mobile data. If you download a file from a link, you need the right to download and use that file.
 
-## Availability and changes
+## Your recordings
 
-We may update the app, and features may change or be removed over time. SafeScribe is offered worldwide, including the European Economic Area and the United Kingdom.
+Your recordings and texts are yours. We do not receive them and claim no rights over them. Recording other people may need their permission where you live, and getting it is your responsibility.
 
-## Warranty and liability
+## Changes, warranty and liability
 
-SafeScribe is provided "as is", without warranties of any kind to the extent permitted by law.
+We may update the app, and features may change. As far as the law allows, the app is provided as it is. Nothing here excludes or limits liability that the law does not allow to be limited, including for intent and gross negligence, and your mandatory consumer rights stay as they are.
 
-Nothing in these terms excludes or limits liability where the law does not allow it to be excluded or limited — including liability arising from gross negligence or wilful misconduct. The purpose of the notices in these terms is to tell you plainly what the app does and does not do, so that you can decide whether to rely on it. Mandatory consumer rights in your country of residence are not affected.
+## Law
 
-## Governing law
+The laws of Türkiye apply. If you are a consumer, you also keep the mandatory protection of the country where you live.
 
-These terms are governed by the laws of the Republic of Türkiye. If you are a consumer, the mandatory consumer protections of your country of residence continue to apply and this clause does not deprive you of them.
-
-## Contact
-
-[safescribeai@gmail.com](mailto:safescribeai@gmail.com)
+Contact: {{ mail }}
